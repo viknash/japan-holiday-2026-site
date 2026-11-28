@@ -1,3 +1,139 @@
 {
- "days": []
+ "days": [
+  {
+   "title": "Day 1 - Wed 2 Dec",
+   "date": "2026-12-02",
+   "place": "Sakurai Futamigaura's Couple Stones",
+   "temperature_2m_max": 19.3,
+   "temperature_2m_min": 13.0,
+   "precipitation_sum": 0.0,
+   "snowfall_sum": 0.0,
+   "wind_gusts_10m_max": 18.4,
+   "watch": []
+  },
+  {
+   "title": "Day 2 - Thu 3 Dec",
+   "date": "2026-12-03",
+   "place": "Mikaeri No Taki Falls",
+   "temperature_2m_max": 18.6,
+   "temperature_2m_min": 12.5,
+   "precipitation_sum": 3.0,
+   "snowfall_sum": 0.0,
+   "wind_gusts_10m_max": 41.4,
+   "watch": []
+  },
+  {
+   "title": "Day 3 - Fri 4 Dec",
+   "date": "2026-12-04",
+   "place": "Kumamoto Castle",
+   "temperature_2m_max": 20.0,
+   "temperature_2m_min": 11.6,
+   "precipitation_sum": 0.0,
+   "snowfall_sum": 0.0,
+   "wind_gusts_10m_max": 19.4,
+   "watch": []
+  },
+  {
+   "title": "Day 4 - Sat 5 Dec",
+   "date": "2026-12-05",
+   "place": "Sengan-en",
+   "temperature_2m_max": 20.2,
+   "temperature_2m_min": 12.0,
+   "precipitation_sum": 12.8,
+   "snowfall_sum": 0.0,
+   "wind_gusts_10m_max": 23.4,
+   "watch": []
+  },
+  {
+   "title": "Day 5 - Sun 6 Dec",
+   "date": "2026-12-06",
+   "place": "Ishinamigawa River Swim Spot",
+   "temperature_2m_max": 26.0,
+   "temperature_2m_min": 14.4,
+   "precipitation_sum": 1.4,
+   "snowfall_sum": 0.0,
+   "wind_gusts_10m_max": 38.5,
+   "watch": []
+  },
+  {
+   "title": "Day 6 - Mon 7 Dec",
+   "date": "2026-12-07",
+   "place": "Nabegataki Falls",
+   "temperature_2m_max": 19.8,
+   "temperature_2m_min": 16.4,
+   "precipitation_sum": 79.8,
+   "snowfall_sum": 0.0,
+   "wind_gusts_10m_max": 62.3,
+   "watch": [
+    "gusts 62 km/h",
+    "rain 80 mm"
+   ]
+  },
+  {
+   "title": "Day 7 - Tue 8 Dec",
+   "date": "2026-12-08",
+   "place": "Chinda Falls",
+   "temperature_2m_max": 21.3,
+   "temperature_2m_min": 16.0,
+   "precipitation_sum": 7.0,
+   "snowfall_sum": 0.0,
+   "wind_gusts_10m_max": 25.6,
+   "watch": []
+  },
+  {
+   "title": "Day 8 - Wed 9 Dec",
+   "date": "2026-12-09",
+   "place": "Higashi Shiiya Falls",
+   "temperature_2m_max": 17.8,
+   "temperature_2m_min": 13.9,
+   "precipitation_sum": 6.2,
+   "snowfall_sum": 0.0,
+   "wind_gusts_10m_max": 23.0,
+   "watch": []
+  },
+  {
+   "title": "Day 9 - Thu 10 Dec",
+   "date": "2026-12-10",
+   "place": "Kuromon Rojiura Bakery (Tojinmachi, closed Tuesdays)",
+   "temperature_2m_max": 17.6,
+   "temperature_2m_min": 13.7,
+   "precipitation_sum": 3.8,
+   "snowfall_sum": 0.0,
+   "wind_gusts_10m_max": 30.2,
+   "watch": []
+  },
+  {
+   "title": "Day 10 - Fri 11 Dec",
+   "date": "2026-12-11",
+   "place": "Hiroshima Station (Shinkansen arrive, coin lockers)",
+   "temperature_2m_max": 17.7,
+   "temperature_2m_min": 11.1,
+   "precipitation_sum": 0.2,
+   "snowfall_sum": 0.0,
+   "wind_gusts_10m_max": 23.0,
+   "watch": []
+  },
+  {
+   "title": "Day 11 - Sat 12 Dec",
+   "date": "2026-12-12",
+   "place": "Osaka Castle",
+   "temperature_2m_max": 16.4,
+   "temperature_2m_min": 10.2,
+   "precipitation_sum": 0.0,
+   "snowfall_sum": 0.0,
+   "wind_gusts_10m_max": 21.2,
+   "watch": []
+  },
+  {
+   "title": "Day 12 - Sun 13 Dec",
+   "date": "2026-12-13",
+   "place": "Nunobiki Falls - Ontaki",
+   "temperature_2m_max": 14.0,
+   "temperature_2m_min": 2.3,
+   "precipitation_sum": 0.0,
+   "snowfall_sum": 0.0,
+   "wind_gusts_10m_max": 22.3,
+   "watch": []
+  }
+ ]
 }
