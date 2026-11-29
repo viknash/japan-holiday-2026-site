@@ -1,10 +1,10 @@
 {
  "reminders": {
   "label": "Booking and cancellation reminders",
-  "last_run": "2026-11-28T00:00:12+00:00",
+  "last_run": "2026-11-29T00:01:03+00:00",
   "ok": true,
-  "detail": "0 due in the next 3 days",
-  "last_ok": "2026-11-28T00:00:12+00:00"
+  "detail": "1 due in the next 3 days; next: Book by Wed 02 Dec (3 days): Rental car from Fukuoka Airport (BOOKED w",
+  "last_ok": "2026-11-29T00:01:03+00:00"
  },
  "weather": {
   "label": "Weather outlook",
@@ -15,9 +15,9 @@
  },
  "push": {
   "label": "Publishing to GitHub",
-  "last_run": "2026-11-28T22:30:02+00:00",
+  "last_run": "2026-11-29T00:30:02+00:00",
   "ok": false,
-  "detail": "public site: up to date; project: 5 commit(s) waiting, push failed (credentials?)",
+  "detail": "public site: up to date; project: 6 commit(s) waiting, push failed (credentials?)",
   "last_ok": "2026-11-24T22:30:00+00:00"
  },
  "maps": {
@@ -36,16 +36,16 @@
  },
  "bookings": {
   "label": "Hotel booking emails",
-  "last_run": "2026-11-28T22:31:16+00:00",
+  "last_run": "2026-11-29T00:19:55+00:00",
   "ok": true,
   "detail": "mailbox checked; 11 booking(s) on file",
-  "last_ok": "2026-11-28T22:31:16+00:00"
+  "last_ok": "2026-11-29T00:19:55+00:00"
  },
  "health": {
   "label": "Health checks",
-  "last_run": "2026-11-27T23:02:11+00:00",
+  "last_run": "2026-11-28T23:02:04+00:00",
   "ok": false,
-  "detail": "4/8 ok; Proton Bridge not listening on 127.0.0.1:1143; hotel emails not read for 2 days: Proton Bridge probably needs a new login; live site not reachable (URLE",
+  "detail": "7/8 ok; project repo has 6 unpushed commit(s)",
   "last_ok": "2026-11-23T23:01:02+00:00"
  },
  "hours": {
@@ -64,10 +64,10 @@
  },
  "flights": {
   "label": "Airline emails (flight changes)",
-  "last_run": "2026-11-28T22:31:17+00:00",
+  "last_run": "2026-11-29T00:19:56+00:00",
   "ok": true,
-  "detail": "0 new email(s) read; 0 flight change alert(s) sent",
-  "last_ok": "2026-11-28T22:31:17+00:00"
+  "detail": "1 new email(s) read; 0 flight change alert(s) sent",
+  "last_ok": "2026-11-29T00:19:56+00:00"
  },
  "hazards": {
   "label": "Earthquake alerts (JMA)",
