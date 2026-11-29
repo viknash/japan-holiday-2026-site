@@ -321,7 +321,7 @@ var links=[].slice.call(document.querySelectorAll('#side a[href^="#"]')),targets
 function spy(){var y=window.scrollY+120,cur=-1;for(var i=0;i<targets.length;i++){if(targets[i]&&targets[i].getBoundingClientRect().top+window.scrollY<=y)cur=i}
 links.forEach(function(a,i){a.classList.toggle('active',i===cur)});if(cur>=0&&window.innerWidth>900){var el=links[cur];var p=document.getElementById('side');var r=el.getBoundingClientRect(),pr=p.getBoundingClientRect();if(r.top<pr.top||r.bottom>pr.bottom){p.scrollTop+=r.top-pr.top-80}}}
 var SKEY='pageFolds',st={};try{st=JSON.parse(localStorage.getItem(SKEY)||'{}')||{}}catch(e){st={}}
-function fkey(d){if(d.id)return d.id;var sec=d.closest('section[id]'),i=sec?[].indexOf.call(sec.querySelectorAll('details'),d):-1;return sec&&i>=0?sec.id+'#'+i:null}
+function fkey(d){if(d.id)return d.id;if(d.closest('section[id^=d]')&&/^d\d+$/.test(d.closest('section[id]').id))return null;/* day-level blocks (Tonight's hotel, Details, tickets and notes) always start collapsed */var sec=d.closest('section[id]'),i=sec?[].indexOf.call(sec.querySelectorAll('details'),d):-1;return sec&&i>=0?sec.id+'#'+i:null}
 var ds=[].slice.call(document.querySelectorAll('details'));
 ds.forEach(function(d){var k=fkey(d);if(k&&typeof st[k]==='boolean')d.open=st[k]});
 document.addEventListener('toggle',function(ev){var d=ev.target;if(!d||d.tagName!=='DETAILS')return;var k=fkey(d);if(!k)return;st[k]=d.open;try{localStorage.setItem(SKEY,JSON.stringify(st))}catch(e){}},true);
