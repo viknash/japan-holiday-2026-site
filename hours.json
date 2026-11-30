@@ -1,5 +1,5 @@
 {
- "checked": "2026-11-29",
+ "checked": "2026-11-30",
  "places": {
   "Dazaifu Tenmangu Shrine": {
    "place_id": "ChIJzfvrKp-bQTURl65fp6vRJLg",
@@ -20138,8 +20138,8 @@
     {
      "date": "Wed 2 Dec",
      "iso": "2026-12-02",
-     "text": "Closed all day (Google's live hours for this week)",
-     "closed": true,
+     "text": "Open 24 hours",
+     "closed": false,
      "unknown": false,
      "source": "live"
     }
@@ -20158,8 +20158,8 @@
     {
      "date": "Wed 2 Dec",
      "iso": "2026-12-02",
-     "text": "Closed all day (Google's live hours for this week)",
-     "closed": true,
+     "text": "Open 24 hours",
+     "closed": false,
      "unknown": false,
      "source": "live"
     }
@@ -20178,8 +20178,8 @@
     {
      "date": "Wed 2 Dec",
      "iso": "2026-12-02",
-     "text": "Closed all day (Google's live hours for this week)",
-     "closed": true,
+     "text": "Open 24 hours",
+     "closed": false,
      "unknown": false,
      "source": "live"
     }
@@ -20198,8 +20198,8 @@
     {
      "date": "Wed 2 Dec",
      "iso": "2026-12-02",
-     "text": "Closed all day (Google's live hours for this week)",
-     "closed": true,
+     "text": "Open 24 hours",
+     "closed": false,
      "unknown": false,
      "source": "live"
     }
@@ -20230,8 +20230,8 @@
     {
      "date": "Thu 3 Dec",
      "iso": "2026-12-03",
-     "text": "Closed all day (Google's live hours for this week)",
-     "closed": true,
+     "text": "Open 24 hours",
+     "closed": false,
      "unknown": false,
      "source": "live"
     }
@@ -20260,8 +20260,8 @@
     {
      "date": "Thu 3 Dec",
      "iso": "2026-12-03",
-     "text": "Closed all day (Google's live hours for this week)",
-     "closed": true,
+     "text": "Open 24 hours",
+     "closed": false,
      "unknown": false,
      "source": "live"
     }
@@ -20322,8 +20322,8 @@
     {
      "date": "Fri 4 Dec",
      "iso": "2026-12-04",
-     "text": "Closed all day (Google's live hours for this week)",
-     "closed": true,
+     "text": "Open 24 hours",
+     "closed": false,
      "unknown": false,
      "source": "live"
     }
@@ -20332,8 +20332,8 @@
     {
      "date": "Fri 4 Dec",
      "iso": "2026-12-04",
-     "text": "Closed all day (Google's live hours for this week)",
-     "closed": true,
+     "text": "Open 24 hours",
+     "closed": false,
      "unknown": false,
      "source": "live"
     }
@@ -20342,8 +20342,8 @@
     {
      "date": "Fri 4 Dec",
      "iso": "2026-12-04",
-     "text": "Closed all day (Google's live hours for this week)",
-     "closed": true,
+     "text": "Open 24 hours",
+     "closed": false,
      "unknown": false,
      "source": "live"
     }
@@ -20374,7 +20374,7 @@
     {
      "date": "Sat 5 Dec",
      "iso": "2026-12-05",
-     "text": "until 23:59 (opened the evening before)",
+     "text": "Open 24 hours",
      "closed": false,
      "unknown": false,
      "source": "live"
@@ -20394,7 +20394,7 @@
     {
      "date": "Sat 5 Dec",
      "iso": "2026-12-05",
-     "text": "until 23:59 (opened the evening before)",
+     "text": "Open 24 hours",
      "closed": false,
      "unknown": false,
      "source": "live"
