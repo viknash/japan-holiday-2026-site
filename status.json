@@ -1,10 +1,10 @@
 {
  "reminders": {
   "label": "Booking and cancellation reminders",
-  "last_run": "2026-11-30T00:02:03+00:00",
+  "last_run": "2026-12-01T00:01:43+00:00",
   "ok": true,
-  "detail": "3 due in the next 3 days; next: Book by Wed 02 Dec (2 days): Rental car from Fukuoka Airport (BOOKED w",
-  "last_ok": "2026-11-30T00:02:03+00:00"
+  "detail": "5 due in the next 3 days; next: Book by Wed 02 Dec (1 days): Rental car from Fukuoka Airport (BOOKED w",
+  "last_ok": "2026-12-01T00:01:43+00:00"
  },
  "weather": {
   "label": "Weather outlook",
@@ -15,10 +15,10 @@
  },
  "push": {
   "label": "Publishing to GitHub",
-  "last_run": "2026-11-30T22:30:01+00:00",
+  "last_run": "2026-12-01T04:30:01+00:00",
   "ok": true,
   "detail": "public site: up to date; project: up to date",
-  "last_ok": "2026-11-30T22:30:01+00:00"
+  "last_ok": "2026-12-01T04:30:01+00:00"
  },
  "maps": {
   "label": "Route maps",
@@ -36,17 +36,17 @@
  },
  "bookings": {
   "label": "Hotel booking emails",
-  "last_run": "2026-11-30T22:31:16+00:00",
+  "last_run": "2026-12-01T04:19:57+00:00",
   "ok": true,
   "detail": "mailbox checked; 11 booking(s) on file",
-  "last_ok": "2026-11-30T22:31:16+00:00"
+  "last_ok": "2026-12-01T04:19:57+00:00"
  },
  "health": {
   "label": "Health checks",
-  "last_run": "2026-11-29T23:00:44+00:00",
+  "last_run": "2026-11-30T23:01:03+00:00",
   "ok": true,
   "detail": "all 8 checks ok",
-  "last_ok": "2026-11-29T23:00:44+00:00"
+  "last_ok": "2026-11-30T23:01:03+00:00"
  },
  "hours": {
   "label": "Opening hours",
@@ -57,17 +57,17 @@
  },
  "adverts": {
   "label": "Telegram adverts",
-  "last_run": "2026-11-30T01:01:46+00:00",
+  "last_run": "2026-12-01T01:02:22+00:00",
   "ok": true,
-  "detail": "option-d posted; next: day-25 on 2026-12-01",
-  "last_ok": "2026-11-30T01:01:46+00:00"
+  "detail": "day-25 posted; that was the last one",
+  "last_ok": "2026-12-01T01:02:22+00:00"
  },
  "flights": {
   "label": "Airline emails (flight changes)",
-  "last_run": "2026-11-30T22:26:55+00:00",
+  "last_run": "2026-12-01T04:26:30+00:00",
   "ok": true,
   "detail": "0 new email(s) read; 0 flight change alert(s) sent",
-  "last_ok": "2026-11-30T22:26:55+00:00"
+  "last_ok": "2026-12-01T04:26:30+00:00"
  },
  "hazards": {
   "label": "Earthquake alerts (JMA)",
