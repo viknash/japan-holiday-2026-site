@@ -8,17 +8,17 @@
  },
  "weather": {
   "label": "Weather outlook",
-  "last_run": "2026-12-01T22:35:16+00:00",
+  "last_run": "2026-12-02T22:35:37+00:00",
   "ok": false,
-  "detail": "15 trip day(s) forecast, 21 more with typical weather; watch: Day 6 - Mon 7 Dec (rain 41 mm)",
+  "detail": "15 trip day(s) forecast, 20 more with typical weather; watch: Day 6 - Mon 7 Dec (rain 83 mm)",
   "last_ok": "2026-11-29T05:30:38+00:00"
  },
  "push": {
   "label": "Publishing to GitHub",
-  "last_run": "2026-12-02T19:30:01+00:00",
+  "last_run": "2026-12-02T22:30:01+00:00",
   "ok": true,
   "detail": "public site: up to date; project: up to date",
-  "last_ok": "2026-12-02T19:30:01+00:00"
+  "last_ok": "2026-12-02T22:30:01+00:00"
  },
  "maps": {
   "label": "Route maps",
@@ -36,10 +36,10 @@
  },
  "bookings": {
   "label": "Hotel booking emails",
-  "last_run": "2026-12-02T19:27:27+00:00",
+  "last_run": "2026-12-02T22:31:37+00:00",
   "ok": true,
   "detail": "mailbox checked; 11 booking(s) on file",
-  "last_ok": "2026-12-02T19:27:27+00:00"
+  "last_ok": "2026-12-02T22:31:37+00:00"
  },
  "health": {
   "label": "Health checks",
@@ -64,10 +64,10 @@
  },
  "flights": {
   "label": "Airline emails (flight changes)",
-  "last_run": "2026-12-02T19:27:28+00:00",
+  "last_run": "2026-12-02T22:31:38+00:00",
   "ok": true,
   "detail": "0 new email(s) read; 0 flight change alert(s) sent",
-  "last_ok": "2026-12-02T19:27:28+00:00"
+  "last_ok": "2026-12-02T22:31:38+00:00"
  },
  "hazards": {
   "label": "Earthquake alerts (JMA)",

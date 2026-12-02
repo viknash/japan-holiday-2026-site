@@ -1,19 +1,6 @@
 {
  "days": [
   {
-   "title": "Day 1 - Wed 2 Dec",
-   "date": "2026-12-02",
-   "place": "Sakurai Futamigaura's Couple Stones",
-   "kind": "forecast",
-   "weather_code": 2,
-   "temperature_2m_max": 18.9,
-   "temperature_2m_min": 14.9,
-   "precipitation_sum": 0.0,
-   "snowfall_sum": 0.0,
-   "wind_gusts_10m_max": 18.0,
-   "watch": []
-  },
-  {
    "title": "Day 2 - Thu 3 Dec",
    "date": "2026-12-03",
    "place": "Mikaeri No Taki Falls",
@@ -45,11 +32,11 @@
    "place": "Sengan-en",
    "kind": "forecast",
    "weather_code": 51,
-   "temperature_2m_max": 21.6,
-   "temperature_2m_min": 10.0,
-   "precipitation_sum": 0.2,
+   "temperature_2m_max": 21.5,
+   "temperature_2m_min": 9.5,
+   "precipitation_sum": 0.3,
    "snowfall_sum": 0.0,
-   "wind_gusts_10m_max": 24.8,
+   "wind_gusts_10m_max": 20.5,
    "watch": []
   },
   {
@@ -57,12 +44,12 @@
    "date": "2026-12-06",
    "place": "Ishinamigawa River Swim Spot",
    "kind": "forecast",
-   "weather_code": 3,
-   "temperature_2m_max": 26.7,
-   "temperature_2m_min": 17.9,
-   "precipitation_sum": 0.0,
+   "weather_code": 55,
+   "temperature_2m_max": 26.6,
+   "temperature_2m_min": 17.8,
+   "precipitation_sum": 3.2,
    "snowfall_sum": 0.0,
-   "wind_gusts_10m_max": 50.4,
+   "wind_gusts_10m_max": 45.0,
    "watch": []
   },
   {
@@ -71,13 +58,13 @@
    "place": "Nabegataki Falls",
    "kind": "forecast",
    "weather_code": 95,
-   "temperature_2m_max": 19.1,
-   "temperature_2m_min": 15.8,
-   "precipitation_sum": 41.0,
+   "temperature_2m_max": 19.7,
+   "temperature_2m_min": 15.5,
+   "precipitation_sum": 82.9,
    "snowfall_sum": 0.0,
-   "wind_gusts_10m_max": 48.6,
+   "wind_gusts_10m_max": 32.4,
    "watch": [
-    "rain 41 mm"
+    "rain 83 mm"
    ]
   },
   {
@@ -85,12 +72,12 @@
    "date": "2026-12-08",
    "place": "Chinda Falls",
    "kind": "forecast",
-   "weather_code": 51,
-   "temperature_2m_max": 20.1,
-   "temperature_2m_min": 13.5,
-   "precipitation_sum": 3.0,
+   "weather_code": 55,
+   "temperature_2m_max": 21.4,
+   "temperature_2m_min": 14.2,
+   "precipitation_sum": 2.1,
    "snowfall_sum": 0.0,
-   "wind_gusts_10m_max": 33.1,
+   "wind_gusts_10m_max": 31.7,
    "watch": []
   },
   {
@@ -99,11 +86,11 @@
    "place": "Higashi Shiiya Falls",
    "kind": "forecast",
    "weather_code": 53,
-   "temperature_2m_max": 12.5,
-   "temperature_2m_min": 10.4,
-   "precipitation_sum": 7.6,
+   "temperature_2m_max": 14.0,
+   "temperature_2m_min": 12.3,
+   "precipitation_sum": 5.6,
    "snowfall_sum": 0.0,
-   "wind_gusts_10m_max": 25.9,
+   "wind_gusts_10m_max": 25.6,
    "watch": []
   },
   {
@@ -112,11 +99,11 @@
    "place": "Kuromon Rojiura Bakery (Tojinmachi, closed Tuesdays)",
    "kind": "forecast",
    "weather_code": 51,
-   "temperature_2m_max": 17.1,
-   "temperature_2m_min": 11.5,
-   "precipitation_sum": 0.6,
+   "temperature_2m_max": 16.7,
+   "temperature_2m_min": 13.6,
+   "precipitation_sum": 6.6,
    "snowfall_sum": 0.0,
-   "wind_gusts_10m_max": 23.4,
+   "wind_gusts_10m_max": 33.5,
    "watch": []
   },
   {
@@ -124,12 +111,12 @@
    "date": "2026-12-11",
    "place": "Hiroshima Station (Shinkansen arrive, coin lockers)",
    "kind": "forecast",
-   "weather_code": 3,
-   "temperature_2m_max": 15.1,
-   "temperature_2m_min": 7.1,
-   "precipitation_sum": 0.0,
+   "weather_code": 51,
+   "temperature_2m_max": 16.3,
+   "temperature_2m_min": 9.7,
+   "precipitation_sum": 0.4,
    "snowfall_sum": 0.0,
-   "wind_gusts_10m_max": 26.6,
+   "wind_gusts_10m_max": 19.8,
    "watch": []
   },
   {
@@ -137,38 +124,42 @@
    "date": "2026-12-12",
    "place": "Osaka Castle",
    "kind": "forecast",
-   "weather_code": 51,
-   "temperature_2m_max": 15.1,
-   "temperature_2m_min": 7.9,
-   "precipitation_sum": 0.2,
+   "weather_code": 81,
+   "temperature_2m_max": 11.4,
+   "temperature_2m_min": 7.3,
+   "precipitation_sum": 33.2,
    "snowfall_sum": 0.0,
-   "wind_gusts_10m_max": 28.1,
-   "watch": []
+   "wind_gusts_10m_max": 49.3,
+   "watch": [
+    "rain 33 mm"
+   ]
   },
   {
    "title": "Day 12 - Sun 13 Dec",
    "date": "2026-12-13",
    "place": "Nunobiki Falls - Ontaki",
    "kind": "forecast",
-   "weather_code": 53,
-   "temperature_2m_max": 10.4,
-   "temperature_2m_min": 7.3,
-   "precipitation_sum": 5.8,
+   "weather_code": 51,
+   "temperature_2m_max": 13.4,
+   "temperature_2m_min": 6.5,
+   "precipitation_sum": 0.4,
    "snowfall_sum": 0.0,
-   "wind_gusts_10m_max": 32.8,
-   "watch": []
+   "wind_gusts_10m_max": 72.4,
+   "watch": [
+    "gusts 72 km/h"
+   ]
   },
   {
    "title": "Day 13 - Mon 14 Dec",
    "date": "2026-12-14",
    "place": "Saga-Arashiyama Station",
    "kind": "forecast",
-   "weather_code": 51,
-   "temperature_2m_max": 15.2,
-   "temperature_2m_min": 3.1,
-   "precipitation_sum": 1.0,
+   "weather_code": 2,
+   "temperature_2m_max": 13.4,
+   "temperature_2m_min": 3.9,
+   "precipitation_sum": 0.0,
    "snowfall_sum": 0.0,
-   "wind_gusts_10m_max": 45.4,
+   "wind_gusts_10m_max": 33.5,
    "watch": []
   },
   {
@@ -176,12 +167,12 @@
    "date": "2026-12-15",
    "place": "Universal Studios Japan Arch Gate (security and entry; park opens about 09:00)",
    "kind": "forecast",
-   "weather_code": 3,
-   "temperature_2m_max": 10.1,
-   "temperature_2m_min": 4.2,
+   "weather_code": 2,
+   "temperature_2m_max": 12.5,
+   "temperature_2m_min": 4.6,
    "precipitation_sum": 0.0,
    "snowfall_sum": 0.0,
-   "wind_gusts_10m_max": 54.7,
+   "wind_gusts_10m_max": 42.5,
    "watch": []
   },
   {
@@ -189,26 +180,30 @@
    "date": "2026-12-16",
    "place": "To-ji Temple",
    "kind": "forecast",
-   "weather_code": 3,
-   "temperature_2m_max": 10.6,
-   "temperature_2m_min": 0.6,
-   "precipitation_sum": 0.0,
+   "weather_code": 80,
+   "temperature_2m_max": 10.5,
+   "temperature_2m_min": 1.1,
+   "precipitation_sum": 17.4,
    "snowfall_sum": 0.0,
-   "wind_gusts_10m_max": 25.6,
-   "watch": []
+   "wind_gusts_10m_max": 38.2,
+   "watch": [
+    "rain 17 mm"
+   ]
   },
   {
-   "title": "Day 17 - Fri 18 Dec",
-   "date": "2026-12-18",
-   "place": "Shin-Osaka Station: board Nozomi 236 at 07:15, change at Nagoya to Kodama 804",
-   "kind": "typical",
-   "temperature_2m_max": 10.8,
-   "temperature_2m_min": 4.0,
-   "precipitation_sum": 1.6,
+   "title": "Day 16 - Thu 17 Dec",
+   "date": "2026-12-17",
+   "place": "Kintetsu-Nara Station (arrive 09:38)",
+   "kind": "forecast",
+   "weather_code": 80,
+   "temperature_2m_max": 16.9,
+   "temperature_2m_min": 8.0,
+   "precipitation_sum": 10.65,
    "snowfall_sum": 0.0,
-   "wind_gusts_10m_max": 41.3,
-   "weather_code": 3,
-   "watch": []
+   "wind_gusts_10m_max": 70.2,
+   "watch": [
+    "gusts 70 km/h"
+   ]
   },
   {
    "title": "Day 18 - Sat 19 Dec",
