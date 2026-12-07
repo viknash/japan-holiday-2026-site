@@ -201,7 +201,7 @@
    "temperature_2m_min": -10.0,
    "precipitation_sum": 0.0,
    "snowfall_sum": 0.0,
-   "wind_gusts_10m_max": 39.6,
+   "wind_gusts_10m_max": 41.8,
    "watch": []
   },
   {
@@ -229,7 +229,7 @@
    "temperature_2m_min": -12.0,
    "precipitation_sum": 4.95,
    "snowfall_sum": 3.47,
-   "wind_gusts_10m_max": 35.6,
+   "wind_gusts_10m_max": 40.0,
    "watch": [
     "snow 3 cm"
    ]
