@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-06",
+ "checked": "2026-12-07",
  "places": {
   "Dazaifu Tenmangu Shrine": {
    "place_id": "ChIJzfvrKp-bQTURl65fp6vRJLg",
@@ -4884,516 +4884,6 @@
      }
     }
    ],
-   "fetched": "2026-12-06"
-  },
-  "Shidaka Lake": {
-   "place_id": "ChIJi_AvHuWlRjURZf-W4ihuFh4",
-   "matched_name": "Shidaka Lake",
-   "distance_m": 0,
-   "status": "OPERATIONAL",
-   "uri": "https://maps.google.com/?cid=2168041392504766309&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
-   "regular": [
-    {
-     "open": {
-      "day": 0,
-      "hour": 8,
-      "minute": 0
-     },
-     "close": {
-      "day": 0,
-      "hour": 17,
-      "minute": 0
-     }
-    },
-    {
-     "open": {
-      "day": 1,
-      "hour": 8,
-      "minute": 0
-     },
-     "close": {
-      "day": 1,
-      "hour": 17,
-      "minute": 0
-     }
-    },
-    {
-     "open": {
-      "day": 2,
-      "hour": 8,
-      "minute": 0
-     },
-     "close": {
-      "day": 2,
-      "hour": 17,
-      "minute": 0
-     }
-    },
-    {
-     "open": {
-      "day": 3,
-      "hour": 8,
-      "minute": 0
-     },
-     "close": {
-      "day": 3,
-      "hour": 17,
-      "minute": 0
-     }
-    },
-    {
-     "open": {
-      "day": 4,
-      "hour": 8,
-      "minute": 0
-     },
-     "close": {
-      "day": 4,
-      "hour": 17,
-      "minute": 0
-     }
-    },
-    {
-     "open": {
-      "day": 5,
-      "hour": 8,
-      "minute": 0
-     },
-     "close": {
-      "day": 5,
-      "hour": 17,
-      "minute": 0
-     }
-    },
-    {
-     "open": {
-      "day": 6,
-      "hour": 8,
-      "minute": 0
-     },
-     "close": {
-      "day": 6,
-      "hour": 17,
-      "minute": 0
-     }
-    }
-   ],
-   "current": [
-    {
-     "open": {
-      "day": 0,
-      "hour": 8,
-      "minute": 0,
-      "date": {
-       "year": 2026,
-       "month": 12,
-       "day": 6
-      }
-     },
-     "close": {
-      "day": 0,
-      "hour": 17,
-      "minute": 0,
-      "date": {
-       "year": 2026,
-       "month": 12,
-       "day": 6
-      }
-     }
-    },
-    {
-     "open": {
-      "day": 1,
-      "hour": 8,
-      "minute": 0,
-      "date": {
-       "year": 2026,
-       "month": 12,
-       "day": 7
-      }
-     },
-     "close": {
-      "day": 1,
-      "hour": 17,
-      "minute": 0,
-      "date": {
-       "year": 2026,
-       "month": 12,
-       "day": 7
-      }
-     }
-    },
-    {
-     "open": {
-      "day": 2,
-      "hour": 8,
-      "minute": 0,
-      "date": {
-       "year": 2026,
-       "month": 12,
-       "day": 8
-      }
-     },
-     "close": {
-      "day": 2,
-      "hour": 17,
-      "minute": 0,
-      "date": {
-       "year": 2026,
-       "month": 12,
-       "day": 8
-      }
-     }
-    },
-    {
-     "open": {
-      "day": 3,
-      "hour": 8,
-      "minute": 0,
-      "date": {
-       "year": 2026,
-       "month": 12,
-       "day": 9
-      }
-     },
-     "close": {
-      "day": 3,
-      "hour": 17,
-      "minute": 0,
-      "date": {
-       "year": 2026,
-       "month": 12,
-       "day": 9
-      }
-     }
-    },
-    {
-     "open": {
-      "day": 4,
-      "hour": 8,
-      "minute": 0,
-      "date": {
-       "year": 2026,
-       "month": 12,
-       "day": 10
-      }
-     },
-     "close": {
-      "day": 4,
-      "hour": 17,
-      "minute": 0,
-      "date": {
-       "year": 2026,
-       "month": 12,
-       "day": 10
-      }
-     }
-    },
-    {
-     "open": {
-      "day": 5,
-      "hour": 8,
-      "minute": 0,
-      "date": {
-       "year": 2026,
-       "month": 12,
-       "day": 11
-      }
-     },
-     "close": {
-      "day": 5,
-      "hour": 17,
-      "minute": 0,
-      "date": {
-       "year": 2026,
-       "month": 12,
-       "day": 11
-      }
-     }
-    },
-    {
-     "open": {
-      "day": 6,
-      "hour": 8,
-      "minute": 0,
-      "date": {
-       "year": 2026,
-       "month": 12,
-       "day": 12
-      }
-     },
-     "close": {
-      "day": 6,
-      "hour": 17,
-      "minute": 0,
-      "date": {
-       "year": 2026,
-       "month": 12,
-       "day": 12
-      }
-     }
-    }
-   ],
-   "fetched": "2026-12-06"
-  },
-  "神楽女湖しょうぶ園": {
-   "place_id": "ChIJK5lCDI2lRjURmFRgM9YodNg",
-   "matched_name": "神楽女湖しょうぶ園",
-   "distance_m": 0,
-   "status": "OPERATIONAL",
-   "uri": "https://maps.google.com/?cid=15597136309940933784&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
-   "regular": [
-    {
-     "open": {
-      "day": 0,
-      "hour": 8,
-      "minute": 0
-     },
-     "close": {
-      "day": 0,
-      "hour": 18,
-      "minute": 0
-     }
-    },
-    {
-     "open": {
-      "day": 1,
-      "hour": 8,
-      "minute": 30
-     },
-     "close": {
-      "day": 1,
-      "hour": 18,
-      "minute": 0
-     }
-    },
-    {
-     "open": {
-      "day": 2,
-      "hour": 8,
-      "minute": 30
-     },
-     "close": {
-      "day": 2,
-      "hour": 18,
-      "minute": 0
-     }
-    },
-    {
-     "open": {
-      "day": 3,
-      "hour": 8,
-      "minute": 30
-     },
-     "close": {
-      "day": 3,
-      "hour": 18,
-      "minute": 0
-     }
-    },
-    {
-     "open": {
-      "day": 4,
-      "hour": 8,
-      "minute": 30
-     },
-     "close": {
-      "day": 4,
-      "hour": 18,
-      "minute": 0
-     }
-    },
-    {
-     "open": {
-      "day": 5,
-      "hour": 8,
-      "minute": 30
-     },
-     "close": {
-      "day": 5,
-      "hour": 18,
-      "minute": 0
-     }
-    },
-    {
-     "open": {
-      "day": 6,
-      "hour": 8,
-      "minute": 0
-     },
-     "close": {
-      "day": 6,
-      "hour": 18,
-      "minute": 0
-     }
-    }
-   ],
-   "current": [
-    {
-     "open": {
-      "day": 0,
-      "hour": 8,
-      "minute": 0,
-      "date": {
-       "year": 2026,
-       "month": 12,
-       "day": 6
-      }
-     },
-     "close": {
-      "day": 0,
-      "hour": 18,
-      "minute": 0,
-      "date": {
-       "year": 2026,
-       "month": 12,
-       "day": 6
-      }
-     }
-    },
-    {
-     "open": {
-      "day": 1,
-      "hour": 8,
-      "minute": 30,
-      "date": {
-       "year": 2026,
-       "month": 12,
-       "day": 7
-      }
-     },
-     "close": {
-      "day": 1,
-      "hour": 18,
-      "minute": 0,
-      "date": {
-       "year": 2026,
-       "month": 12,
-       "day": 7
-      }
-     }
-    },
-    {
-     "open": {
-      "day": 2,
-      "hour": 8,
-      "minute": 30,
-      "date": {
-       "year": 2026,
-       "month": 12,
-       "day": 8
-      }
-     },
-     "close": {
-      "day": 2,
-      "hour": 18,
-      "minute": 0,
-      "date": {
-       "year": 2026,
-       "month": 12,
-       "day": 8
-      }
-     }
-    },
-    {
-     "open": {
-      "day": 3,
-      "hour": 8,
-      "minute": 30,
-      "date": {
-       "year": 2026,
-       "month": 12,
-       "day": 9
-      }
-     },
-     "close": {
-      "day": 3,
-      "hour": 18,
-      "minute": 0,
-      "date": {
-       "year": 2026,
-       "month": 12,
-       "day": 9
-      }
-     }
-    },
-    {
-     "open": {
-      "day": 4,
-      "hour": 8,
-      "minute": 30,
-      "date": {
-       "year": 2026,
-       "month": 12,
-       "day": 10
-      }
-     },
-     "close": {
-      "day": 4,
-      "hour": 18,
-      "minute": 0,
-      "date": {
-       "year": 2026,
-       "month": 12,
-       "day": 10
-      }
-     }
-    },
-    {
-     "open": {
-      "day": 5,
-      "hour": 8,
-      "minute": 30,
-      "date": {
-       "year": 2026,
-       "month": 12,
-       "day": 11
-      }
-     },
-     "close": {
-      "day": 5,
-      "hour": 18,
-      "minute": 0,
-      "date": {
-       "year": 2026,
-       "month": 12,
-       "day": 11
-      }
-     }
-    },
-    {
-     "open": {
-      "day": 6,
-      "hour": 8,
-      "minute": 0,
-      "date": {
-       "year": 2026,
-       "month": 12,
-       "day": 12
-      }
-     },
-     "close": {
-      "day": 6,
-      "hour": 18,
-      "minute": 0,
-      "date": {
-       "year": 2026,
-       "month": 12,
-       "day": 12
-      }
-     }
-    }
-   ],
-   "fetched": "2026-12-06"
-  },
-  "Mizunashi Waterfall.": {
-   "place_id": "ChIJP_RPo6alRjURRczpD4EqY50",
-   "matched_name": "Mizunashi Waterfall.",
-   "distance_m": 0,
-   "status": "OPERATIONAL",
-   "uri": "https://maps.google.com/?cid=11340955020455169093&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
-   "regular": [],
-   "current": [],
    "fetched": "2026-12-06"
   },
   "Higashi Shiiya Falls": {
@@ -20120,6 +19610,1176 @@
    "regular": [],
    "current": [],
    "fetched": "2026-12-06"
+  },
+  "Umi Jigoku": {
+   "place_id": "ChIJq4-fiLynRjURj0PbI_2JcAw",
+   "matched_name": "Umi Jigoku",
+   "distance_m": 0,
+   "status": "OPERATIONAL",
+   "uri": "https://maps.google.com/?cid=896368046168032143&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "regular": [
+    {
+     "open": {
+      "day": 0,
+      "hour": 8,
+      "minute": 0
+     },
+     "close": {
+      "day": 0,
+      "hour": 17,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 1,
+      "hour": 8,
+      "minute": 0
+     },
+     "close": {
+      "day": 1,
+      "hour": 17,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 2,
+      "hour": 8,
+      "minute": 0
+     },
+     "close": {
+      "day": 2,
+      "hour": 17,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 3,
+      "hour": 8,
+      "minute": 0
+     },
+     "close": {
+      "day": 3,
+      "hour": 17,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 4,
+      "hour": 8,
+      "minute": 0
+     },
+     "close": {
+      "day": 4,
+      "hour": 17,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 5,
+      "hour": 8,
+      "minute": 0
+     },
+     "close": {
+      "day": 5,
+      "hour": 17,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 6,
+      "hour": 8,
+      "minute": 0
+     },
+     "close": {
+      "day": 6,
+      "hour": 17,
+      "minute": 0
+     }
+    }
+   ],
+   "current": [
+    {
+     "open": {
+      "day": 0,
+      "hour": 8,
+      "minute": 0,
+      "date": {
+       "year": 2026,
+       "month": 12,
+       "day": 13
+      }
+     },
+     "close": {
+      "day": 0,
+      "hour": 17,
+      "minute": 0,
+      "date": {
+       "year": 2026,
+       "month": 12,
+       "day": 13
+      }
+     }
+    },
+    {
+     "open": {
+      "day": 1,
+      "hour": 8,
+      "minute": 0,
+      "date": {
+       "year": 2026,
+       "month": 12,
+       "day": 7
+      }
+     },
+     "close": {
+      "day": 1,
+      "hour": 17,
+      "minute": 0,
+      "date": {
+       "year": 2026,
+       "month": 12,
+       "day": 7
+      }
+     }
+    },
+    {
+     "open": {
+      "day": 2,
+      "hour": 8,
+      "minute": 0,
+      "date": {
+       "year": 2026,
+       "month": 12,
+       "day": 8
+      }
+     },
+     "close": {
+      "day": 2,
+      "hour": 17,
+      "minute": 0,
+      "date": {
+       "year": 2026,
+       "month": 12,
+       "day": 8
+      }
+     }
+    },
+    {
+     "open": {
+      "day": 3,
+      "hour": 8,
+      "minute": 0,
+      "date": {
+       "year": 2026,
+       "month": 12,
+       "day": 9
+      }
+     },
+     "close": {
+      "day": 3,
+      "hour": 17,
+      "minute": 0,
+      "date": {
+       "year": 2026,
+       "month": 12,
+       "day": 9
+      }
+     }
+    },
+    {
+     "open": {
+      "day": 4,
+      "hour": 8,
+      "minute": 0,
+      "date": {
+       "year": 2026,
+       "month": 12,
+       "day": 10
+      }
+     },
+     "close": {
+      "day": 4,
+      "hour": 17,
+      "minute": 0,
+      "date": {
+       "year": 2026,
+       "month": 12,
+       "day": 10
+      }
+     }
+    },
+    {
+     "open": {
+      "day": 5,
+      "hour": 8,
+      "minute": 0,
+      "date": {
+       "year": 2026,
+       "month": 12,
+       "day": 11
+      }
+     },
+     "close": {
+      "day": 5,
+      "hour": 17,
+      "minute": 0,
+      "date": {
+       "year": 2026,
+       "month": 12,
+       "day": 11
+      }
+     }
+    },
+    {
+     "open": {
+      "day": 6,
+      "hour": 8,
+      "minute": 0,
+      "date": {
+       "year": 2026,
+       "month": 12,
+       "day": 12
+      }
+     },
+     "close": {
+      "day": 6,
+      "hour": 17,
+      "minute": 0,
+      "date": {
+       "year": 2026,
+       "month": 12,
+       "day": 12
+      }
+     }
+    }
+   ],
+   "fetched": "2026-12-07"
+  },
+  "Beppu Jigoku (Hells of Beppu)": {
+   "place_id": "ChIJOaW8YLmnRjUR8hDZNS3N3Is",
+   "matched_name": "Beppu Jigoku (Hells of Beppu)",
+   "distance_m": 0,
+   "status": "OPERATIONAL",
+   "uri": "https://maps.google.com/?cid=10078155660208967922&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "regular": [
+    {
+     "open": {
+      "day": 0,
+      "hour": 8,
+      "minute": 0
+     },
+     "close": {
+      "day": 0,
+      "hour": 17,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 1,
+      "hour": 8,
+      "minute": 0
+     },
+     "close": {
+      "day": 1,
+      "hour": 17,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 2,
+      "hour": 8,
+      "minute": 0
+     },
+     "close": {
+      "day": 2,
+      "hour": 17,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 3,
+      "hour": 8,
+      "minute": 0
+     },
+     "close": {
+      "day": 3,
+      "hour": 17,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 4,
+      "hour": 8,
+      "minute": 0
+     },
+     "close": {
+      "day": 4,
+      "hour": 17,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 5,
+      "hour": 8,
+      "minute": 0
+     },
+     "close": {
+      "day": 5,
+      "hour": 17,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 6,
+      "hour": 8,
+      "minute": 0
+     },
+     "close": {
+      "day": 6,
+      "hour": 17,
+      "minute": 0
+     }
+    }
+   ],
+   "current": [
+    {
+     "open": {
+      "day": 0,
+      "hour": 8,
+      "minute": 0,
+      "date": {
+       "year": 2026,
+       "month": 12,
+       "day": 13
+      }
+     },
+     "close": {
+      "day": 0,
+      "hour": 17,
+      "minute": 0,
+      "date": {
+       "year": 2026,
+       "month": 12,
+       "day": 13
+      }
+     }
+    },
+    {
+     "open": {
+      "day": 1,
+      "hour": 8,
+      "minute": 0,
+      "date": {
+       "year": 2026,
+       "month": 12,
+       "day": 7
+      }
+     },
+     "close": {
+      "day": 1,
+      "hour": 17,
+      "minute": 0,
+      "date": {
+       "year": 2026,
+       "month": 12,
+       "day": 7
+      }
+     }
+    },
+    {
+     "open": {
+      "day": 2,
+      "hour": 8,
+      "minute": 0,
+      "date": {
+       "year": 2026,
+       "month": 12,
+       "day": 8
+      }
+     },
+     "close": {
+      "day": 2,
+      "hour": 17,
+      "minute": 0,
+      "date": {
+       "year": 2026,
+       "month": 12,
+       "day": 8
+      }
+     }
+    },
+    {
+     "open": {
+      "day": 3,
+      "hour": 8,
+      "minute": 0,
+      "date": {
+       "year": 2026,
+       "month": 12,
+       "day": 9
+      }
+     },
+     "close": {
+      "day": 3,
+      "hour": 17,
+      "minute": 0,
+      "date": {
+       "year": 2026,
+       "month": 12,
+       "day": 9
+      }
+     }
+    },
+    {
+     "open": {
+      "day": 4,
+      "hour": 8,
+      "minute": 0,
+      "date": {
+       "year": 2026,
+       "month": 12,
+       "day": 10
+      }
+     },
+     "close": {
+      "day": 4,
+      "hour": 17,
+      "minute": 0,
+      "date": {
+       "year": 2026,
+       "month": 12,
+       "day": 10
+      }
+     }
+    },
+    {
+     "open": {
+      "day": 5,
+      "hour": 8,
+      "minute": 0,
+      "date": {
+       "year": 2026,
+       "month": 12,
+       "day": 11
+      }
+     },
+     "close": {
+      "day": 5,
+      "hour": 17,
+      "minute": 0,
+      "date": {
+       "year": 2026,
+       "month": 12,
+       "day": 11
+      }
+     }
+    },
+    {
+     "open": {
+      "day": 6,
+      "hour": 8,
+      "minute": 0,
+      "date": {
+       "year": 2026,
+       "month": 12,
+       "day": 12
+      }
+     },
+     "close": {
+      "day": 6,
+      "hour": 17,
+      "minute": 0,
+      "date": {
+       "year": 2026,
+       "month": 12,
+       "day": 12
+      }
+     }
+    }
+   ],
+   "fetched": "2026-12-07"
+  },
+  "Tatsumaki Jigoku": {
+   "place_id": "ChIJt1p5-oKnRjURsXgSclZu924",
+   "matched_name": "Tatsumaki Jigoku",
+   "distance_m": 0,
+   "status": "OPERATIONAL",
+   "uri": "https://maps.google.com/?cid=7995980980979660977&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "regular": [
+    {
+     "open": {
+      "day": 0,
+      "hour": 8,
+      "minute": 0
+     },
+     "close": {
+      "day": 0,
+      "hour": 17,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 1,
+      "hour": 8,
+      "minute": 0
+     },
+     "close": {
+      "day": 1,
+      "hour": 17,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 2,
+      "hour": 8,
+      "minute": 0
+     },
+     "close": {
+      "day": 2,
+      "hour": 17,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 3,
+      "hour": 8,
+      "minute": 0
+     },
+     "close": {
+      "day": 3,
+      "hour": 17,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 4,
+      "hour": 8,
+      "minute": 0
+     },
+     "close": {
+      "day": 4,
+      "hour": 17,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 5,
+      "hour": 8,
+      "minute": 0
+     },
+     "close": {
+      "day": 5,
+      "hour": 17,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 6,
+      "hour": 8,
+      "minute": 0
+     },
+     "close": {
+      "day": 6,
+      "hour": 17,
+      "minute": 0
+     }
+    }
+   ],
+   "current": [
+    {
+     "open": {
+      "day": 0,
+      "hour": 8,
+      "minute": 0,
+      "date": {
+       "year": 2026,
+       "month": 12,
+       "day": 13
+      }
+     },
+     "close": {
+      "day": 0,
+      "hour": 17,
+      "minute": 0,
+      "date": {
+       "year": 2026,
+       "month": 12,
+       "day": 13
+      }
+     }
+    },
+    {
+     "open": {
+      "day": 1,
+      "hour": 8,
+      "minute": 0,
+      "date": {
+       "year": 2026,
+       "month": 12,
+       "day": 7
+      }
+     },
+     "close": {
+      "day": 1,
+      "hour": 17,
+      "minute": 0,
+      "date": {
+       "year": 2026,
+       "month": 12,
+       "day": 7
+      }
+     }
+    },
+    {
+     "open": {
+      "day": 2,
+      "hour": 8,
+      "minute": 0,
+      "date": {
+       "year": 2026,
+       "month": 12,
+       "day": 8
+      }
+     },
+     "close": {
+      "day": 2,
+      "hour": 17,
+      "minute": 0,
+      "date": {
+       "year": 2026,
+       "month": 12,
+       "day": 8
+      }
+     }
+    },
+    {
+     "open": {
+      "day": 3,
+      "hour": 8,
+      "minute": 0,
+      "date": {
+       "year": 2026,
+       "month": 12,
+       "day": 9
+      }
+     },
+     "close": {
+      "day": 3,
+      "hour": 17,
+      "minute": 0,
+      "date": {
+       "year": 2026,
+       "month": 12,
+       "day": 9
+      }
+     }
+    },
+    {
+     "open": {
+      "day": 4,
+      "hour": 8,
+      "minute": 0,
+      "date": {
+       "year": 2026,
+       "month": 12,
+       "day": 10
+      }
+     },
+     "close": {
+      "day": 4,
+      "hour": 17,
+      "minute": 0,
+      "date": {
+       "year": 2026,
+       "month": 12,
+       "day": 10
+      }
+     }
+    },
+    {
+     "open": {
+      "day": 5,
+      "hour": 8,
+      "minute": 0,
+      "date": {
+       "year": 2026,
+       "month": 12,
+       "day": 11
+      }
+     },
+     "close": {
+      "day": 5,
+      "hour": 17,
+      "minute": 0,
+      "date": {
+       "year": 2026,
+       "month": 12,
+       "day": 11
+      }
+     }
+    },
+    {
+     "open": {
+      "day": 6,
+      "hour": 8,
+      "minute": 0,
+      "date": {
+       "year": 2026,
+       "month": 12,
+       "day": 12
+      }
+     },
+     "close": {
+      "day": 6,
+      "hour": 17,
+      "minute": 0,
+      "date": {
+       "year": 2026,
+       "month": 12,
+       "day": 12
+      }
+     }
+    }
+   ],
+   "fetched": "2026-12-07"
+  },
+  "Nigiri Chojiro Ogura (lunch, reserved 13:00 for 3)": {
+   "place_id": "ChIJCQyPME4QAWAROVUK4fI9DMg",
+   "matched_name": "Nigiri Chojiro Ogura",
+   "distance_m": 0,
+   "status": "OPERATIONAL",
+   "uri": "https://maps.google.com/?cid=14414964620673045817&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "regular": [
+    {
+     "open": {
+      "day": 0,
+      "hour": 11,
+      "minute": 0
+     },
+     "close": {
+      "day": 0,
+      "hour": 23,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 1,
+      "hour": 11,
+      "minute": 0
+     },
+     "close": {
+      "day": 1,
+      "hour": 15,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 1,
+      "hour": 17,
+      "minute": 0
+     },
+     "close": {
+      "day": 1,
+      "hour": 23,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 2,
+      "hour": 11,
+      "minute": 0
+     },
+     "close": {
+      "day": 2,
+      "hour": 15,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 2,
+      "hour": 17,
+      "minute": 0
+     },
+     "close": {
+      "day": 2,
+      "hour": 23,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 3,
+      "hour": 11,
+      "minute": 0
+     },
+     "close": {
+      "day": 3,
+      "hour": 15,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 3,
+      "hour": 17,
+      "minute": 0
+     },
+     "close": {
+      "day": 3,
+      "hour": 23,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 4,
+      "hour": 11,
+      "minute": 0
+     },
+     "close": {
+      "day": 4,
+      "hour": 15,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 4,
+      "hour": 17,
+      "minute": 0
+     },
+     "close": {
+      "day": 4,
+      "hour": 23,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 5,
+      "hour": 11,
+      "minute": 0
+     },
+     "close": {
+      "day": 5,
+      "hour": 15,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 5,
+      "hour": 17,
+      "minute": 0
+     },
+     "close": {
+      "day": 5,
+      "hour": 23,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 6,
+      "hour": 11,
+      "minute": 0
+     },
+     "close": {
+      "day": 6,
+      "hour": 23,
+      "minute": 0
+     }
+    }
+   ],
+   "current": [
+    {
+     "open": {
+      "day": 0,
+      "hour": 11,
+      "minute": 0,
+      "date": {
+       "year": 2026,
+       "month": 12,
+       "day": 13
+      }
+     },
+     "close": {
+      "day": 0,
+      "hour": 23,
+      "minute": 0,
+      "date": {
+       "year": 2026,
+       "month": 12,
+       "day": 13
+      }
+     }
+    },
+    {
+     "open": {
+      "day": 1,
+      "hour": 11,
+      "minute": 0,
+      "date": {
+       "year": 2026,
+       "month": 12,
+       "day": 7
+      }
+     },
+     "close": {
+      "day": 1,
+      "hour": 15,
+      "minute": 0,
+      "date": {
+       "year": 2026,
+       "month": 12,
+       "day": 7
+      }
+     }
+    },
+    {
+     "open": {
+      "day": 1,
+      "hour": 17,
+      "minute": 0,
+      "date": {
+       "year": 2026,
+       "month": 12,
+       "day": 7
+      }
+     },
+     "close": {
+      "day": 1,
+      "hour": 23,
+      "minute": 0,
+      "date": {
+       "year": 2026,
+       "month": 12,
+       "day": 7
+      }
+     }
+    },
+    {
+     "open": {
+      "day": 2,
+      "hour": 11,
+      "minute": 0,
+      "date": {
+       "year": 2026,
+       "month": 12,
+       "day": 8
+      }
+     },
+     "close": {
+      "day": 2,
+      "hour": 15,
+      "minute": 0,
+      "date": {
+       "year": 2026,
+       "month": 12,
+       "day": 8
+      }
+     }
+    },
+    {
+     "open": {
+      "day": 2,
+      "hour": 17,
+      "minute": 0,
+      "date": {
+       "year": 2026,
+       "month": 12,
+       "day": 8
+      }
+     },
+     "close": {
+      "day": 2,
+      "hour": 23,
+      "minute": 0,
+      "date": {
+       "year": 2026,
+       "month": 12,
+       "day": 8
+      }
+     }
+    },
+    {
+     "open": {
+      "day": 3,
+      "hour": 11,
+      "minute": 0,
+      "date": {
+       "year": 2026,
+       "month": 12,
+       "day": 9
+      }
+     },
+     "close": {
+      "day": 3,
+      "hour": 15,
+      "minute": 0,
+      "date": {
+       "year": 2026,
+       "month": 12,
+       "day": 9
+      }
+     }
+    },
+    {
+     "open": {
+      "day": 3,
+      "hour": 17,
+      "minute": 0,
+      "date": {
+       "year": 2026,
+       "month": 12,
+       "day": 9
+      }
+     },
+     "close": {
+      "day": 3,
+      "hour": 23,
+      "minute": 0,
+      "date": {
+       "year": 2026,
+       "month": 12,
+       "day": 9
+      }
+     }
+    },
+    {
+     "open": {
+      "day": 4,
+      "hour": 11,
+      "minute": 0,
+      "date": {
+       "year": 2026,
+       "month": 12,
+       "day": 10
+      }
+     },
+     "close": {
+      "day": 4,
+      "hour": 15,
+      "minute": 0,
+      "date": {
+       "year": 2026,
+       "month": 12,
+       "day": 10
+      }
+     }
+    },
+    {
+     "open": {
+      "day": 4,
+      "hour": 17,
+      "minute": 0,
+      "date": {
+       "year": 2026,
+       "month": 12,
+       "day": 10
+      }
+     },
+     "close": {
+      "day": 4,
+      "hour": 23,
+      "minute": 0,
+      "date": {
+       "year": 2026,
+       "month": 12,
+       "day": 10
+      }
+     }
+    },
+    {
+     "open": {
+      "day": 5,
+      "hour": 11,
+      "minute": 0,
+      "date": {
+       "year": 2026,
+       "month": 12,
+       "day": 11
+      }
+     },
+     "close": {
+      "day": 5,
+      "hour": 15,
+      "minute": 0,
+      "date": {
+       "year": 2026,
+       "month": 12,
+       "day": 11
+      }
+     }
+    },
+    {
+     "open": {
+      "day": 5,
+      "hour": 17,
+      "minute": 0,
+      "date": {
+       "year": 2026,
+       "month": 12,
+       "day": 11
+      }
+     },
+     "close": {
+      "day": 5,
+      "hour": 23,
+      "minute": 0,
+      "date": {
+       "year": 2026,
+       "month": 12,
+       "day": 11
+      }
+     }
+    },
+    {
+     "open": {
+      "day": 6,
+      "hour": 11,
+      "minute": 0,
+      "date": {
+       "year": 2026,
+       "month": 12,
+       "day": 12
+      }
+     },
+     "close": {
+      "day": 6,
+      "hour": 23,
+      "minute": 0,
+      "date": {
+       "year": 2026,
+       "month": 12,
+       "day": 12
+      }
+     }
+    }
+   ],
+   "fetched": "2026-12-07"
   }
  },
  "visits": {
@@ -20585,8 +21245,8 @@
     }
    ]
   },
-  "Day 7 - Tue 8 Dec: Bungo-ono falls, the Beppu Hells and the Beppu hills (back to Beppu)": {
-   "Chinda Falls": [
+  "Day 7 - Tue 8 Dec: Bungo-ono falls and the Beppu Hells (back to Beppu)": {
+   "Kōmori Falls Observatory": [
     {
      "date": "Tue 8 Dec",
      "iso": "2026-12-08",
@@ -20606,11 +21266,31 @@
      "source": "live"
     }
    ],
-   "Kōmori Falls Observatory": [
+   "Chinda Falls": [
     {
      "date": "Tue 8 Dec",
      "iso": "2026-12-08",
      "text": "Open 24 hours",
+     "closed": false,
+     "unknown": false,
+     "source": "live"
+    }
+   ],
+   "Umi Jigoku": [
+    {
+     "date": "Tue 8 Dec",
+     "iso": "2026-12-08",
+     "text": "08:00-17:00",
+     "closed": false,
+     "unknown": false,
+     "source": "live"
+    }
+   ],
+   "Beppu Jigoku (Hells of Beppu)": [
+    {
+     "date": "Tue 8 Dec",
+     "iso": "2026-12-08",
+     "text": "08:00-17:00",
      "closed": false,
      "unknown": false,
      "source": "live"
@@ -20646,7 +21326,7 @@
      "source": "live"
     }
    ],
-   "Shidaka Lake": [
+   "Tatsumaki Jigoku": [
     {
      "date": "Tue 8 Dec",
      "iso": "2026-12-08",
@@ -20654,26 +21334,6 @@
      "closed": false,
      "unknown": false,
      "source": "live"
-    }
-   ],
-   "神楽女湖しょうぶ園": [
-    {
-     "date": "Tue 8 Dec",
-     "iso": "2026-12-08",
-     "text": "08:30-18:00",
-     "closed": false,
-     "unknown": false,
-     "source": "live"
-    }
-   ],
-   "Mizunashi Waterfall.": [
-    {
-     "date": "Tue 8 Dec",
-     "iso": "2026-12-08",
-     "text": "Opening hours not listed on Google (check the official site)",
-     "closed": false,
-     "unknown": true,
-     "source": "none"
     }
    ]
   },
@@ -21147,6 +21807,16 @@
      "date": "Wed 16 Dec",
      "iso": "2026-12-16",
      "text": "08:40-17:00",
+     "closed": false,
+     "unknown": false,
+     "source": "weekly"
+    }
+   ],
+   "Nigiri Chojiro Ogura (lunch, reserved 13:00 for 3)": [
+    {
+     "date": "Wed 16 Dec",
+     "iso": "2026-12-16",
+     "text": "11:00-15:00, 17:00-23:00",
      "closed": false,
      "unknown": false,
      "source": "weekly"
