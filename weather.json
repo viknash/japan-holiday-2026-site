@@ -5,28 +5,30 @@
    "date": "2026-12-07",
    "place": "Nabegataki Falls",
    "kind": "forecast",
-   "weather_code": 63,
-   "temperature_2m_max": 21.5,
-   "temperature_2m_min": 14.7,
-   "precipitation_sum": 31.0,
+   "weather_code": 65,
+   "temperature_2m_max": 23.1,
+   "temperature_2m_min": 15.4,
+   "precipitation_sum": 37.0,
    "snowfall_sum": 0.0,
-   "wind_gusts_10m_max": 38.5,
+   "wind_gusts_10m_max": 52.6,
    "watch": [
-    "rain 31 mm"
+    "rain 37 mm"
    ]
   },
   {
    "title": "Day 7 - Tue 8 Dec",
    "date": "2026-12-08",
-   "place": "Chinda Falls",
+   "place": "Kōmori Falls Observatory",
    "kind": "forecast",
    "weather_code": 3,
-   "temperature_2m_max": 21.4,
-   "temperature_2m_min": 16.2,
+   "temperature_2m_max": 21.9,
+   "temperature_2m_min": 15.1,
    "precipitation_sum": 0.0,
    "snowfall_sum": 0.0,
-   "wind_gusts_10m_max": 40.7,
-   "watch": []
+   "wind_gusts_10m_max": 64.8,
+   "watch": [
+    "gusts 65 km/h"
+   ]
   },
   {
    "title": "Day 8 - Wed 9 Dec",
@@ -38,7 +40,7 @@
    "temperature_2m_min": 10.1,
    "precipitation_sum": 3.5,
    "snowfall_sum": 0.0,
-   "wind_gusts_10m_max": 33.5,
+   "wind_gusts_10m_max": 33.8,
    "watch": []
   },
   {
@@ -46,12 +48,12 @@
    "date": "2026-12-10",
    "place": "Kuromon Rojiura Bakery (Tojinmachi, closed Tuesdays)",
    "kind": "forecast",
-   "weather_code": 55,
-   "temperature_2m_max": 16.2,
-   "temperature_2m_min": 12.9,
-   "precipitation_sum": 5.4,
+   "weather_code": 53,
+   "temperature_2m_max": 19.0,
+   "temperature_2m_min": 13.3,
+   "precipitation_sum": 2.9,
    "snowfall_sum": 0.0,
-   "wind_gusts_10m_max": 22.7,
+   "wind_gusts_10m_max": 23.0,
    "watch": []
   },
   {
@@ -60,11 +62,11 @@
    "place": "Hiroshima Station (Shinkansen arrive, coin lockers)",
    "kind": "forecast",
    "weather_code": 51,
-   "temperature_2m_max": 15.7,
-   "temperature_2m_min": 8.5,
+   "temperature_2m_max": 16.9,
+   "temperature_2m_min": 10.6,
    "precipitation_sum": 0.9,
    "snowfall_sum": 0.0,
-   "wind_gusts_10m_max": 24.1,
+   "wind_gusts_10m_max": 36.7,
    "watch": []
   },
   {
@@ -73,11 +75,11 @@
    "place": "Osaka Castle",
    "kind": "forecast",
    "weather_code": 45,
-   "temperature_2m_max": 14.1,
-   "temperature_2m_min": 5.9,
+   "temperature_2m_max": 15.4,
+   "temperature_2m_min": 8.8,
    "precipitation_sum": 0.0,
    "snowfall_sum": 0.0,
-   "wind_gusts_10m_max": 14.0,
+   "wind_gusts_10m_max": 18.7,
    "watch": []
   },
   {
@@ -85,12 +87,12 @@
    "date": "2026-12-13",
    "place": "Nunobiki Falls - Ontaki",
    "kind": "forecast",
-   "weather_code": 45,
-   "temperature_2m_max": 14.4,
-   "temperature_2m_min": 8.4,
-   "precipitation_sum": 0.0,
+   "weather_code": 80,
+   "temperature_2m_max": 16.0,
+   "temperature_2m_min": 8.7,
+   "precipitation_sum": 4.4,
    "snowfall_sum": 0.0,
-   "wind_gusts_10m_max": 31.3,
+   "wind_gusts_10m_max": 21.6,
    "watch": []
   },
   {
@@ -98,40 +100,41 @@
    "date": "2026-12-14",
    "place": "Saga-Arashiyama Station",
    "kind": "forecast",
-   "weather_code": 53,
-   "temperature_2m_max": 12.5,
-   "temperature_2m_min": 5.4,
-   "precipitation_sum": 3.0,
+   "weather_code": 81,
+   "temperature_2m_max": 13.2,
+   "temperature_2m_min": 5.6,
+   "precipitation_sum": 32.4,
    "snowfall_sum": 0.0,
-   "wind_gusts_10m_max": 32.0,
-   "watch": []
+   "wind_gusts_10m_max": 60.5,
+   "watch": [
+    "gusts 60 km/h",
+    "rain 32 mm"
+   ]
   },
   {
    "title": "Day 14 - Tue 15 Dec",
    "date": "2026-12-15",
    "place": "Universal Studios Japan Arch Gate (security and entry; park opens about 09:00)",
    "kind": "forecast",
-   "weather_code": 3,
-   "temperature_2m_max": 10.0,
-   "temperature_2m_min": 4.6,
+   "weather_code": 2,
+   "temperature_2m_max": 10.5,
+   "temperature_2m_min": 4.1,
    "precipitation_sum": 0.0,
    "snowfall_sum": 0.0,
-   "wind_gusts_10m_max": 61.2,
-   "watch": [
-    "gusts 61 km/h"
-   ]
+   "wind_gusts_10m_max": 46.1,
+   "watch": []
   },
   {
    "title": "Day 15 - Wed 16 Dec",
    "date": "2026-12-16",
    "place": "To-ji Temple",
    "kind": "forecast",
-   "weather_code": 51,
-   "temperature_2m_max": 9.7,
-   "temperature_2m_min": 1.3,
-   "precipitation_sum": 0.2,
+   "weather_code": 1,
+   "temperature_2m_max": 11.3,
+   "temperature_2m_min": 0.8,
+   "precipitation_sum": 0.0,
    "snowfall_sum": 0.0,
-   "wind_gusts_10m_max": 31.0,
+   "wind_gusts_10m_max": 27.7,
    "watch": []
   },
   {
@@ -139,27 +142,25 @@
    "date": "2026-12-17",
    "place": "Kintetsu-Nara Station (arrive 09:38)",
    "kind": "forecast",
-   "weather_code": 81,
-   "temperature_2m_max": 14.1,
-   "temperature_2m_min": 5.8,
-   "precipitation_sum": 20.4,
+   "weather_code": 51,
+   "temperature_2m_max": 11.6,
+   "temperature_2m_min": 2.7,
+   "precipitation_sum": 2.0,
    "snowfall_sum": 0.0,
-   "wind_gusts_10m_max": 27.0,
-   "watch": [
-    "rain 20 mm"
-   ]
+   "wind_gusts_10m_max": 43.9,
+   "watch": []
   },
   {
    "title": "Day 17 - Fri 18 Dec",
    "date": "2026-12-18",
    "place": "Shin-Osaka Station: board Nozomi 236 at 07:15, change at Nagoya to Kodama 804",
    "kind": "forecast",
-   "weather_code": 51,
-   "temperature_2m_max": 14.7,
-   "temperature_2m_min": 8.0,
-   "precipitation_sum": 0.2,
+   "weather_code": 55,
+   "temperature_2m_max": 16.5,
+   "temperature_2m_min": 9.4,
+   "precipitation_sum": 8.6,
    "snowfall_sum": 0.0,
-   "wind_gusts_10m_max": 20.2,
+   "wind_gusts_10m_max": 29.5,
    "watch": []
   },
   {
@@ -167,27 +168,25 @@
    "date": "2026-12-19",
    "place": "Ueno Zoological Gardens",
    "kind": "forecast",
-   "weather_code": 55,
-   "temperature_2m_max": 10.9,
-   "temperature_2m_min": 7.2,
-   "precipitation_sum": 16.0,
+   "weather_code": 45,
+   "temperature_2m_max": 17.0,
+   "temperature_2m_min": 7.0,
+   "precipitation_sum": 0.0,
    "snowfall_sum": 0.0,
-   "wind_gusts_10m_max": 28.4,
-   "watch": [
-    "rain 16 mm"
-   ]
+   "wind_gusts_10m_max": 27.0,
+   "watch": []
   },
   {
    "title": "Day 19 - Sun 20 Dec",
    "date": "2026-12-20",
    "place": "Omiya Station: change to Hayabusa 5 (08:42)",
    "kind": "forecast",
-   "weather_code": 55,
-   "temperature_2m_max": 15.4,
-   "temperature_2m_min": 7.9,
-   "precipitation_sum": 4.0,
+   "weather_code": 3,
+   "temperature_2m_max": 9.8,
+   "temperature_2m_min": 4.5,
+   "precipitation_sum": 0.0,
    "snowfall_sum": 0.0,
-   "wind_gusts_10m_max": 25.6,
+   "wind_gusts_10m_max": 14.0,
    "watch": []
   },
   {
@@ -195,15 +194,72 @@
    "date": "2026-12-21",
    "place": "Hakodate Morning Market (suggested)",
    "kind": "forecast",
-   "weather_code": 73,
-   "temperature_2m_max": 4.9,
-   "temperature_2m_min": -1.8,
-   "precipitation_sum": 6.45,
-   "snowfall_sum": 2.84,
-   "wind_gusts_10m_max": 95.0,
+   "weather_code": 85,
+   "temperature_2m_max": -1.6,
+   "temperature_2m_min": -9.5,
+   "precipitation_sum": 3.6,
+   "snowfall_sum": 2.52,
+   "wind_gusts_10m_max": 52.2,
    "watch": [
-    "snow 3 cm",
-    "gusts 95 km/h"
+    "snow 3 cm"
+   ]
+  },
+  {
+   "title": "Option A - Sapporo city (Hokkaido Jingu, Beer Museum, Odori Park, TV Tower)",
+   "date": "2026-12-22",
+   "place": "Hokkaido Jingu shrine and Maruyama Park (suggested)",
+   "kind": "forecast",
+   "weather_code": 85,
+   "temperature_2m_max": 0.2,
+   "temperature_2m_min": -11.2,
+   "precipitation_sum": 4.75,
+   "snowfall_sum": 3.04,
+   "wind_gusts_10m_max": 41.0,
+   "watch": [
+    "snow 3 cm"
+   ]
+  },
+  {
+   "title": "Option B - Noboribetsu, Lake Toya and Niseko guided day tour (replaces Otaru)",
+   "date": "2026-12-22",
+   "place": "Noboribetsu Jigokudani (Hell Valley)",
+   "kind": "forecast",
+   "weather_code": 73,
+   "temperature_2m_max": 1.4,
+   "temperature_2m_min": -15.1,
+   "precipitation_sum": 2.2,
+   "snowfall_sum": 0.56,
+   "wind_gusts_10m_max": 38.5,
+   "watch": [
+    "snow 1 cm"
+   ]
+  },
+  {
+   "title": "Option C - Biei and Shirogane Blue Pond (long day trip)",
+   "date": "2026-12-22",
+   "place": "Biei Station (arrive 10:12)",
+   "kind": "forecast",
+   "weather_code": 71,
+   "temperature_2m_max": -0.1,
+   "temperature_2m_min": -17.7,
+   "precipitation_sum": 0.4,
+   "snowfall_sum": 0.28,
+   "wind_gusts_10m_max": 21.6,
+   "watch": []
+  },
+  {
+   "title": "Option D - Full day skiing at Sapporo Teine (Olympia zone)",
+   "date": "2026-12-22",
+   "place": "Teine Station (arrive 08:02; bus from the South Exit, stand 3, cash or SAPICA)",
+   "kind": "forecast",
+   "weather_code": 85,
+   "temperature_2m_max": 0.6,
+   "temperature_2m_min": -8.7,
+   "precipitation_sum": 4.75,
+   "snowfall_sum": 3.32,
+   "wind_gusts_10m_max": 54.7,
+   "watch": [
+    "snow 3 cm"
    ]
   },
   {
