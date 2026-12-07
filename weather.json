@@ -1,21 +1,6 @@
 {
  "days": [
   {
-   "title": "Day 6 - Mon 7 Dec",
-   "date": "2026-12-07",
-   "place": "Nabegataki Falls",
-   "kind": "forecast",
-   "weather_code": 65,
-   "temperature_2m_max": 23.1,
-   "temperature_2m_min": 15.4,
-   "precipitation_sum": 37.0,
-   "snowfall_sum": 0.0,
-   "wind_gusts_10m_max": 52.6,
-   "watch": [
-    "rain 37 mm"
-   ]
-  },
-  {
    "title": "Day 7 - Tue 8 Dec",
    "date": "2026-12-08",
    "place": "Kōmori Falls Observatory",
@@ -33,14 +18,14 @@
   {
    "title": "Day 8 - Wed 9 Dec",
    "date": "2026-12-09",
-   "place": "Higashi Shiiya Falls",
+   "place": "Susaki Falls Observation Deck",
    "kind": "forecast",
    "weather_code": 61,
-   "temperature_2m_max": 14.1,
-   "temperature_2m_min": 10.1,
+   "temperature_2m_max": 14.0,
+   "temperature_2m_min": 10.0,
    "precipitation_sum": 3.5,
    "snowfall_sum": 0.0,
-   "wind_gusts_10m_max": 33.8,
+   "wind_gusts_10m_max": 20.9,
    "watch": []
   },
   {
@@ -261,58 +246,6 @@
    "watch": [
     "snow 3 cm"
    ]
-  },
-  {
-   "title": "Option A - Sapporo city (Hokkaido Jingu, Beer Museum, Odori Park, TV Tower)",
-   "date": "2026-12-23",
-   "place": "Hokkaido Jingu shrine and Maruyama Park (suggested)",
-   "kind": "typical",
-   "temperature_2m_max": -0.1,
-   "temperature_2m_min": -7.3,
-   "precipitation_sum": 3.2,
-   "snowfall_sum": 1.4,
-   "wind_gusts_10m_max": 36.5,
-   "weather_code": 73,
-   "watch": []
-  },
-  {
-   "title": "Option B - Noboribetsu, Lake Toya and Niseko guided day tour (replaces Otaru)",
-   "date": "2026-12-23",
-   "place": "Noboribetsu Jigokudani (Hell Valley)",
-   "kind": "typical",
-   "temperature_2m_max": -0.5,
-   "temperature_2m_min": -6.6,
-   "precipitation_sum": 2.7,
-   "snowfall_sum": 0.6,
-   "wind_gusts_10m_max": 52.7,
-   "weather_code": 71,
-   "watch": []
-  },
-  {
-   "title": "Option C - Biei and Shirogane Blue Pond (long day trip)",
-   "date": "2026-12-23",
-   "place": "Biei Station (arrive 10:12)",
-   "kind": "typical",
-   "temperature_2m_max": -2.6,
-   "temperature_2m_min": -9.0,
-   "precipitation_sum": 3.9,
-   "snowfall_sum": 2.4,
-   "wind_gusts_10m_max": 30.8,
-   "weather_code": 73,
-   "watch": []
-  },
-  {
-   "title": "Option D - Full day skiing at Sapporo Teine (Olympia zone)",
-   "date": "2026-12-23",
-   "place": "Teine Station (arrive 08:02; bus from the South Exit, stand 3, cash or SAPICA)",
-   "kind": "typical",
-   "temperature_2m_max": -0.1,
-   "temperature_2m_min": -7.3,
-   "precipitation_sum": 3.2,
-   "snowfall_sum": 1.4,
-   "wind_gusts_10m_max": 36.5,
-   "weather_code": 73,
-   "watch": []
   },
   {
    "title": "Option A - Sapporo city (Hokkaido Jingu, Beer Museum, Odori Park, TV Tower)",
