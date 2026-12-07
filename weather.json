@@ -195,9 +195,9 @@
    "place": "Hokkaido Jingu shrine and Maruyama Park (suggested)",
    "kind": "forecast",
    "weather_code": 85,
-   "temperature_2m_max": 0.2,
+   "temperature_2m_max": 1.9,
    "temperature_2m_min": -11.2,
-   "precipitation_sum": 4.75,
+   "precipitation_sum": 4.35,
    "snowfall_sum": 3.04,
    "wind_gusts_10m_max": 41.0,
    "watch": [
@@ -209,15 +209,13 @@
    "date": "2026-12-22",
    "place": "Noboribetsu Jigokudani (Hell Valley)",
    "kind": "forecast",
-   "weather_code": 73,
-   "temperature_2m_max": 1.4,
+   "weather_code": 45,
+   "temperature_2m_max": 3.9,
    "temperature_2m_min": -15.1,
-   "precipitation_sum": 2.2,
-   "snowfall_sum": 0.56,
+   "precipitation_sum": 0.0,
+   "snowfall_sum": 0.0,
    "wind_gusts_10m_max": 38.5,
-   "watch": [
-    "snow 1 cm"
-   ]
+   "watch": []
   },
   {
    "title": "Option C - Biei and Shirogane Blue Pond (long day trip)",
@@ -225,7 +223,7 @@
    "place": "Biei Station (arrive 10:12)",
    "kind": "forecast",
    "weather_code": 71,
-   "temperature_2m_max": -0.1,
+   "temperature_2m_max": 1.5,
    "temperature_2m_min": -17.7,
    "precipitation_sum": 0.4,
    "snowfall_sum": 0.28,
@@ -238,9 +236,9 @@
    "place": "Teine Station (arrive 08:02; bus from the South Exit, stand 3, cash or SAPICA)",
    "kind": "forecast",
    "weather_code": 85,
-   "temperature_2m_max": 0.6,
+   "temperature_2m_max": 2.2,
    "temperature_2m_min": -8.7,
-   "precipitation_sum": 4.75,
+   "precipitation_sum": 4.95,
    "snowfall_sum": 3.32,
    "wind_gusts_10m_max": 54.7,
    "watch": [
