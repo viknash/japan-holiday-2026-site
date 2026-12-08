@@ -20,12 +20,12 @@
    "date": "2026-12-09",
    "place": "Susaki Falls Observation Deck",
    "kind": "forecast",
-   "weather_code": 53,
-   "temperature_2m_max": 13.1,
-   "temperature_2m_min": 9.1,
-   "precipitation_sum": 1.4,
+   "weather_code": 51,
+   "temperature_2m_max": 13.2,
+   "temperature_2m_min": 9.0,
+   "precipitation_sum": 0.4,
    "snowfall_sum": 0.0,
-   "wind_gusts_10m_max": 34.2,
+   "wind_gusts_10m_max": 35.3,
    "watch": []
   },
   {
@@ -38,7 +38,7 @@
    "temperature_2m_min": 12.9,
    "precipitation_sum": 0.1,
    "snowfall_sum": 0.0,
-   "wind_gusts_10m_max": 26.3,
+   "wind_gusts_10m_max": 30.6,
    "watch": []
   },
   {
@@ -47,11 +47,11 @@
    "place": "Hiroshima Station (Shinkansen arrive, coin lockers)",
    "kind": "forecast",
    "weather_code": 51,
-   "temperature_2m_max": 17.1,
-   "temperature_2m_min": 9.3,
+   "temperature_2m_max": 16.8,
+   "temperature_2m_min": 8.8,
    "precipitation_sum": 0.3,
    "snowfall_sum": 0.0,
-   "wind_gusts_10m_max": 32.4,
+   "wind_gusts_10m_max": 32.0,
    "watch": []
   },
   {
@@ -60,11 +60,11 @@
    "place": "Osaka Castle",
    "kind": "forecast",
    "weather_code": 3,
-   "temperature_2m_max": 16.2,
-   "temperature_2m_min": 7.9,
+   "temperature_2m_max": 15.8,
+   "temperature_2m_min": 8.6,
    "precipitation_sum": 0.0,
    "snowfall_sum": 0.0,
-   "wind_gusts_10m_max": 26.6,
+   "wind_gusts_10m_max": 27.7,
    "watch": []
   },
   {
@@ -72,12 +72,12 @@
    "date": "2026-12-13",
    "place": "Nunobiki Falls - Ontaki",
    "kind": "forecast",
-   "weather_code": 55,
-   "temperature_2m_max": 14.6,
-   "temperature_2m_min": 7.7,
-   "precipitation_sum": 2.5,
+   "weather_code": 51,
+   "temperature_2m_max": 15.2,
+   "temperature_2m_min": 8.1,
+   "precipitation_sum": 0.2,
    "snowfall_sum": 0.0,
-   "wind_gusts_10m_max": 25.6,
+   "wind_gusts_10m_max": 19.4,
    "watch": []
   },
   {
@@ -85,14 +85,14 @@
    "date": "2026-12-14",
    "place": "Saga-Arashiyama Station",
    "kind": "forecast",
-   "weather_code": 55,
-   "temperature_2m_max": 13.4,
-   "temperature_2m_min": 4.9,
-   "precipitation_sum": 15.7,
+   "weather_code": 80,
+   "temperature_2m_max": 14.1,
+   "temperature_2m_min": 6.9,
+   "precipitation_sum": 17.4,
    "snowfall_sum": 0.0,
-   "wind_gusts_10m_max": 59.0,
+   "wind_gusts_10m_max": 49.7,
    "watch": [
-    "rain 16 mm"
+    "rain 17 mm"
    ]
   },
   {
@@ -100,12 +100,12 @@
    "date": "2026-12-15",
    "place": "Universal Studios Japan Arch Gate (security and entry; park opens about 09:00)",
    "kind": "forecast",
-   "weather_code": 2,
-   "temperature_2m_max": 11.7,
-   "temperature_2m_min": 4.2,
+   "weather_code": 3,
+   "temperature_2m_max": 12.9,
+   "temperature_2m_min": 4.6,
    "precipitation_sum": 0.0,
    "snowfall_sum": 0.0,
-   "wind_gusts_10m_max": 56.2,
+   "wind_gusts_10m_max": 53.3,
    "watch": []
   },
   {
@@ -114,11 +114,11 @@
    "place": "To-ji Temple",
    "kind": "forecast",
    "weather_code": 51,
-   "temperature_2m_max": 11.6,
-   "temperature_2m_min": 0.9,
-   "precipitation_sum": 0.2,
+   "temperature_2m_max": 9.6,
+   "temperature_2m_min": 0.8,
+   "precipitation_sum": 0.4,
    "snowfall_sum": 0.0,
-   "wind_gusts_10m_max": 25.2,
+   "wind_gusts_10m_max": 20.2,
    "watch": []
   },
   {
@@ -126,27 +126,25 @@
    "date": "2026-12-17",
    "place": "Kintetsu-Nara Station (arrive 09:38)",
    "kind": "forecast",
-   "weather_code": 81,
-   "temperature_2m_max": 14.1,
-   "temperature_2m_min": 8.9,
-   "precipitation_sum": 32.2,
+   "weather_code": 80,
+   "temperature_2m_max": 17.1,
+   "temperature_2m_min": 8.6,
+   "precipitation_sum": 13.0,
    "snowfall_sum": 0.0,
-   "wind_gusts_10m_max": 54.7,
-   "watch": [
-    "rain 32 mm"
-   ]
+   "wind_gusts_10m_max": 41.8,
+   "watch": []
   },
   {
    "title": "Day 17 - Fri 18 Dec",
    "date": "2026-12-18",
    "place": "Shin-Osaka Station: board Nozomi 236 at 07:15, change at Nagoya to Kodama 804",
    "kind": "forecast",
-   "weather_code": 53,
-   "temperature_2m_max": 15.7,
-   "temperature_2m_min": 11.1,
-   "precipitation_sum": 4.8,
+   "weather_code": 3,
+   "temperature_2m_max": 16.3,
+   "temperature_2m_min": 7.8,
+   "precipitation_sum": 0.0,
    "snowfall_sum": 0.0,
-   "wind_gusts_10m_max": 24.5,
+   "wind_gusts_10m_max": 24.1,
    "watch": []
   },
   {
@@ -154,12 +152,12 @@
    "date": "2026-12-19",
    "place": "Ueno Zoological Gardens",
    "kind": "forecast",
-   "weather_code": 51,
-   "temperature_2m_max": 15.8,
-   "temperature_2m_min": 10.9,
-   "precipitation_sum": 1.6,
+   "weather_code": 3,
+   "temperature_2m_max": 10.8,
+   "temperature_2m_min": 7.7,
+   "precipitation_sum": 0.0,
    "snowfall_sum": 0.0,
-   "wind_gusts_10m_max": 16.6,
+   "wind_gusts_10m_max": 22.3,
    "watch": []
   },
   {
@@ -167,15 +165,14 @@
    "date": "2026-12-20",
    "place": "Omiya Station: change to Hayabusa 5 (08:42)",
    "kind": "forecast",
-   "weather_code": 86,
-   "temperature_2m_max": 12.7,
-   "temperature_2m_min": 0.6,
-   "precipitation_sum": 19.6,
-   "snowfall_sum": 3.5,
-   "wind_gusts_10m_max": 30.2,
+   "weather_code": 80,
+   "temperature_2m_max": 9.1,
+   "temperature_2m_min": 7.4,
+   "precipitation_sum": 15.2,
+   "snowfall_sum": 0.0,
+   "wind_gusts_10m_max": 26.6,
    "watch": [
-    "snow 4 cm",
-    "rain 20 mm"
+    "rain 15 mm"
    ]
   },
   {
@@ -183,40 +180,45 @@
    "date": "2026-12-21",
    "place": "Hakodate Morning Market (suggested)",
    "kind": "forecast",
-   "weather_code": 3,
-   "temperature_2m_max": -1.4,
-   "temperature_2m_min": -6.2,
-   "precipitation_sum": 0.0,
-   "snowfall_sum": 0.0,
-   "wind_gusts_10m_max": 40.3,
-   "watch": []
+   "weather_code": 73,
+   "temperature_2m_max": 1.2,
+   "temperature_2m_min": -5.7,
+   "precipitation_sum": 1.2,
+   "snowfall_sum": 0.84,
+   "wind_gusts_10m_max": 25.2,
+   "watch": [
+    "snow 1 cm"
+   ]
   },
   {
    "title": "Option A - Sapporo city (Hokkaido Jingu, Beer Museum, Odori Park, TV Tower)",
    "date": "2026-12-22",
    "place": "Hokkaido Jingu shrine and Maruyama Park (suggested)",
    "kind": "forecast",
-   "weather_code": 3,
-   "temperature_2m_max": -3.0,
-   "temperature_2m_min": -10.0,
-   "precipitation_sum": 0.0,
-   "snowfall_sum": 0.0,
-   "wind_gusts_10m_max": 39.6,
-   "watch": []
+   "weather_code": 85,
+   "temperature_2m_max": 2.0,
+   "temperature_2m_min": -9.1,
+   "precipitation_sum": 3.0,
+   "snowfall_sum": 1.4,
+   "wind_gusts_10m_max": 58.0,
+   "watch": [
+    "snow 1 cm"
+   ]
   },
   {
    "title": "Option B - Noboribetsu, Lake Toya and Niseko guided day tour (replaces Otaru)",
    "date": "2026-12-22",
    "place": "Noboribetsu Jigokudani (Hell Valley)",
    "kind": "forecast",
-   "weather_code": 2,
-   "temperature_2m_max": -4.5,
-   "temperature_2m_min": -8.1,
-   "precipitation_sum": 0.0,
-   "snowfall_sum": 0.0,
-   "wind_gusts_10m_max": 62.6,
+   "weather_code": 85,
+   "temperature_2m_max": -0.2,
+   "temperature_2m_min": -13.6,
+   "precipitation_sum": 5.4,
+   "snowfall_sum": 3.78,
+   "wind_gusts_10m_max": 70.9,
    "watch": [
-    "gusts 63 km/h"
+    "snow 4 cm",
+    "gusts 71 km/h"
    ]
   },
   {
@@ -225,13 +227,13 @@
    "place": "Biei Station (arrive 10:12)",
    "kind": "forecast",
    "weather_code": 85,
-   "temperature_2m_max": -5.6,
-   "temperature_2m_min": -12.1,
-   "precipitation_sum": 4.95,
-   "snowfall_sum": 3.47,
-   "wind_gusts_10m_max": 35.6,
+   "temperature_2m_max": -0.1,
+   "temperature_2m_min": -17.9,
+   "precipitation_sum": 3.2,
+   "snowfall_sum": 2.24,
+   "wind_gusts_10m_max": 57.2,
    "watch": [
-    "snow 3 cm"
+    "snow 2 cm"
    ]
   },
   {
@@ -239,25 +241,28 @@
    "date": "2026-12-22",
    "place": "Teine Station (arrive 08:02; bus from the South Exit, stand 3, cash or SAPICA)",
    "kind": "forecast",
-   "weather_code": 3,
-   "temperature_2m_max": -2.9,
-   "temperature_2m_min": -5.9,
-   "precipitation_sum": 0.0,
-   "snowfall_sum": 0.0,
-   "wind_gusts_10m_max": 58.3,
-   "watch": []
+   "weather_code": 85,
+   "temperature_2m_max": 2.5,
+   "temperature_2m_min": -8.0,
+   "precipitation_sum": 4.2,
+   "snowfall_sum": 1.47,
+   "wind_gusts_10m_max": 79.2,
+   "watch": [
+    "snow 1 cm",
+    "gusts 79 km/h"
+   ]
   },
   {
    "title": "Option A - Sapporo city (Hokkaido Jingu, Beer Museum, Odori Park, TV Tower)",
    "date": "2026-12-23",
    "place": "Hokkaido Jingu shrine and Maruyama Park (suggested)",
    "kind": "forecast",
-   "weather_code": 45,
-   "temperature_2m_max": -2.6,
-   "temperature_2m_min": -8.2,
+   "weather_code": 3,
+   "temperature_2m_max": -2.2,
+   "temperature_2m_min": -8.5,
    "precipitation_sum": 0.0,
    "snowfall_sum": 0.0,
-   "wind_gusts_10m_max": 42.1,
+   "wind_gusts_10m_max": 49.3,
    "watch": []
   },
   {
@@ -267,23 +272,25 @@
    "kind": "forecast",
    "weather_code": 3,
    "temperature_2m_max": -3.3,
-   "temperature_2m_min": -7.4,
+   "temperature_2m_min": -11.6,
    "precipitation_sum": 0.0,
    "snowfall_sum": 0.0,
-   "wind_gusts_10m_max": 29.9,
-   "watch": []
+   "wind_gusts_10m_max": 63.0,
+   "watch": [
+    "gusts 63 km/h"
+   ]
   },
   {
    "title": "Option C - Biei and Shirogane Blue Pond (long day trip)",
    "date": "2026-12-23",
    "place": "Biei Station (arrive 10:12)",
    "kind": "forecast",
-   "weather_code": 73,
-   "temperature_2m_max": -6.2,
-   "temperature_2m_min": -12.2,
-   "precipitation_sum": 1.5,
-   "snowfall_sum": 0.84,
-   "wind_gusts_10m_max": 20.2,
+   "weather_code": 85,
+   "temperature_2m_max": -3.2,
+   "temperature_2m_min": -13.6,
+   "precipitation_sum": 1.45,
+   "snowfall_sum": 0.8,
+   "wind_gusts_10m_max": 42.5,
    "watch": [
     "snow 1 cm"
    ]
@@ -293,13 +300,15 @@
    "date": "2026-12-23",
    "place": "Teine Station (arrive 08:02; bus from the South Exit, stand 3, cash or SAPICA)",
    "kind": "forecast",
-   "weather_code": 45,
+   "weather_code": 3,
    "temperature_2m_max": -1.8,
-   "temperature_2m_min": -5.6,
+   "temperature_2m_min": -8.2,
    "precipitation_sum": 0.0,
    "snowfall_sum": 0.0,
-   "wind_gusts_10m_max": 42.1,
-   "watch": []
+   "wind_gusts_10m_max": 68.0,
+   "watch": [
+    "gusts 68 km/h"
+   ]
   },
   {
    "title": "Option A - Sapporo city (Hokkaido Jingu, Beer Museum, Odori Park, TV Tower)",
