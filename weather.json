@@ -7,7 +7,7 @@
    "kind": "forecast",
    "weather_code": 3,
    "temperature_2m_max": 22.0,
-   "temperature_2m_min": 14.9,
+   "temperature_2m_min": 15.1,
    "precipitation_sum": 0.0,
    "snowfall_sum": 0.0,
    "wind_gusts_10m_max": 60.8,
@@ -21,9 +21,9 @@
    "place": "Susaki Falls Observation Deck",
    "kind": "forecast",
    "weather_code": 51,
-   "temperature_2m_max": 13.2,
-   "temperature_2m_min": 9.0,
-   "precipitation_sum": 0.4,
+   "temperature_2m_max": 13.1,
+   "temperature_2m_min": 9.3,
+   "precipitation_sum": 0.1,
    "snowfall_sum": 0.0,
    "wind_gusts_10m_max": 35.3,
    "watch": []
@@ -72,10 +72,10 @@
    "date": "2026-12-13",
    "place": "Nunobiki Falls - Ontaki",
    "kind": "forecast",
-   "weather_code": 51,
+   "weather_code": 53,
    "temperature_2m_max": 15.2,
    "temperature_2m_min": 8.1,
-   "precipitation_sum": 0.2,
+   "precipitation_sum": 2.0,
    "snowfall_sum": 0.0,
    "wind_gusts_10m_max": 19.4,
    "watch": []
@@ -85,14 +85,14 @@
    "date": "2026-12-14",
    "place": "Saga-Arashiyama Station",
    "kind": "forecast",
-   "weather_code": 80,
+   "weather_code": 61,
    "temperature_2m_max": 14.1,
    "temperature_2m_min": 6.9,
-   "precipitation_sum": 17.4,
+   "precipitation_sum": 15.6,
    "snowfall_sum": 0.0,
    "wind_gusts_10m_max": 49.7,
    "watch": [
-    "rain 17 mm"
+    "rain 16 mm"
    ]
   },
   {
@@ -257,13 +257,15 @@
    "date": "2026-12-23",
    "place": "Hokkaido Jingu shrine and Maruyama Park (suggested)",
    "kind": "forecast",
-   "weather_code": 3,
+   "weather_code": 73,
    "temperature_2m_max": -2.2,
    "temperature_2m_min": -8.5,
-   "precipitation_sum": 0.0,
-   "snowfall_sum": 0.0,
+   "precipitation_sum": 5.7,
+   "snowfall_sum": 3.78,
    "wind_gusts_10m_max": 49.3,
-   "watch": []
+   "watch": [
+    "snow 4 cm"
+   ]
   },
   {
    "title": "Option B - Noboribetsu, Lake Toya and Niseko guided day tour (replaces Otaru)",
@@ -271,9 +273,9 @@
    "place": "Noboribetsu Jigokudani (Hell Valley)",
    "kind": "forecast",
    "weather_code": 3,
-   "temperature_2m_max": -3.3,
+   "temperature_2m_max": -3.1,
    "temperature_2m_min": -11.6,
-   "precipitation_sum": 0.0,
+   "precipitation_sum": 0.3,
    "snowfall_sum": 0.0,
    "wind_gusts_10m_max": 63.0,
    "watch": [
@@ -288,11 +290,11 @@
    "weather_code": 85,
    "temperature_2m_max": -3.2,
    "temperature_2m_min": -13.6,
-   "precipitation_sum": 1.45,
-   "snowfall_sum": 0.8,
+   "precipitation_sum": 4.5,
+   "snowfall_sum": 2.73,
    "wind_gusts_10m_max": 42.5,
    "watch": [
-    "snow 1 cm"
+    "snow 3 cm"
    ]
   },
   {
@@ -300,13 +302,14 @@
    "date": "2026-12-23",
    "place": "Teine Station (arrive 08:02; bus from the South Exit, stand 3, cash or SAPICA)",
    "kind": "forecast",
-   "weather_code": 3,
+   "weather_code": 86,
    "temperature_2m_max": -1.8,
    "temperature_2m_min": -8.2,
-   "precipitation_sum": 0.0,
-   "snowfall_sum": 0.0,
+   "precipitation_sum": 6.15,
+   "snowfall_sum": 4.1,
    "wind_gusts_10m_max": 68.0,
    "watch": [
+    "snow 4 cm",
     "gusts 68 km/h"
    ]
   },
