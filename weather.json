@@ -7,7 +7,7 @@
    "kind": "forecast",
    "weather_code": 3,
    "temperature_2m_max": 14.6,
-   "temperature_2m_min": 9.9,
+   "temperature_2m_min": 10.0,
    "precipitation_sum": 0.0,
    "snowfall_sum": 0.0,
    "wind_gusts_10m_max": 32.4,
@@ -18,10 +18,10 @@
    "date": "2026-12-10",
    "place": "Kuromon Rojiura Bakery (Tojinmachi, closed Tuesdays)",
    "kind": "forecast",
-   "weather_code": 51,
-   "temperature_2m_max": 16.3,
-   "temperature_2m_min": 12.8,
-   "precipitation_sum": 0.1,
+   "weather_code": 53,
+   "temperature_2m_max": 16.2,
+   "temperature_2m_min": 12.9,
+   "precipitation_sum": 0.9,
    "snowfall_sum": 0.0,
    "wind_gusts_10m_max": 41.8,
    "watch": []
@@ -33,7 +33,7 @@
    "kind": "forecast",
    "weather_code": 3,
    "temperature_2m_max": 16.7,
-   "temperature_2m_min": 7.8,
+   "temperature_2m_min": 9.7,
    "precipitation_sum": 0.0,
    "snowfall_sum": 0.0,
    "wind_gusts_10m_max": 34.9,
@@ -298,12 +298,12 @@
    "date": "2026-12-24",
    "place": "Hokkaido Jingu shrine and Maruyama Park (suggested)",
    "kind": "forecast",
-   "weather_code": 45,
+   "weather_code": 3,
    "temperature_2m_max": -2.3,
    "temperature_2m_min": -15.2,
    "precipitation_sum": 0.0,
    "snowfall_sum": 0.0,
-   "wind_gusts_10m_max": 31.7,
+   "wind_gusts_10m_max": 23.8,
    "watch": []
   },
   {
@@ -316,7 +316,7 @@
    "temperature_2m_min": -10.5,
    "precipitation_sum": 0.2,
    "snowfall_sum": 0.14,
-   "wind_gusts_10m_max": 27.7,
+   "wind_gusts_10m_max": 24.8,
    "watch": []
   },
   {
@@ -329,7 +329,7 @@
    "temperature_2m_min": -12.1,
    "precipitation_sum": 0.3,
    "snowfall_sum": 0.0,
-   "wind_gusts_10m_max": 42.1,
+   "wind_gusts_10m_max": 16.6,
    "watch": []
   },
   {
@@ -337,12 +337,12 @@
    "date": "2026-12-24",
    "place": "Teine Station (arrive 08:02; bus from the South Exit, stand 3, cash or SAPICA)",
    "kind": "forecast",
-   "weather_code": 45,
+   "weather_code": 3,
    "temperature_2m_max": -0.8,
    "temperature_2m_min": -10.5,
    "precipitation_sum": 0.0,
    "snowfall_sum": 0.0,
-   "wind_gusts_10m_max": 31.7,
+   "wind_gusts_10m_max": 29.2,
    "watch": []
   },
   {
