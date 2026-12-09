@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-07",
+ "checked": "2026-12-09",
  "places": {
   "Dazaifu Tenmangu Shrine": {
    "place_id": "ChIJzfvrKp-bQTURl65fp6vRJLg",
@@ -4886,49 +4886,6 @@
    ],
    "fetched": "2026-12-06"
   },
-  "Higashi Shiiya Falls": {
-   "place_id": "ChIJ2--QpsSpRjURpItNWqoqGhI",
-   "matched_name": "Higashi Shiiya Falls",
-   "distance_m": 0,
-   "status": "OPERATIONAL",
-   "uri": "https://maps.google.com/?cid=1304401953225018276&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
-   "regular": [
-    {
-     "open": {
-      "day": 0,
-      "hour": 0,
-      "minute": 0
-     }
-    }
-   ],
-   "current": [
-    {
-     "open": {
-      "day": 0,
-      "hour": 0,
-      "minute": 0,
-      "truncated": true,
-      "date": {
-       "year": 2026,
-       "month": 12,
-       "day": 6
-      }
-     },
-     "close": {
-      "day": 6,
-      "hour": 23,
-      "minute": 59,
-      "truncated": true,
-      "date": {
-       "year": 2026,
-       "month": 12,
-       "day": 12
-      }
-     }
-    }
-   ],
-   "fetched": "2026-12-06"
-  },
   "Susaki Falls Observation Deck": {
    "place_id": "ChIJdedIcq2pRjUR0C2Q8dhb1xk",
    "matched_name": "Susaki Falls Observation Deck",
@@ -4970,59 +4927,6 @@
      }
     }
    ],
-   "fetched": "2026-12-06"
-  },
-  "Amari Falls": {
-   "place_id": "ChIJsbwnSvuqRjURhaXifAuefSM",
-   "matched_name": "Amari Falls",
-   "distance_m": 0,
-   "status": "OPERATIONAL",
-   "uri": "https://maps.google.com/?cid=2557373935593366917&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
-   "regular": [
-    {
-     "open": {
-      "day": 0,
-      "hour": 0,
-      "minute": 0
-     }
-    }
-   ],
-   "current": [
-    {
-     "open": {
-      "day": 0,
-      "hour": 0,
-      "minute": 0,
-      "truncated": true,
-      "date": {
-       "year": 2026,
-       "month": 12,
-       "day": 6
-      }
-     },
-     "close": {
-      "day": 6,
-      "hour": 23,
-      "minute": 59,
-      "truncated": true,
-      "date": {
-       "year": 2026,
-       "month": 12,
-       "day": 12
-      }
-     }
-    }
-   ],
-   "fetched": "2026-12-06"
-  },
-  "Yo Shrine": {
-   "place_id": "ChIJD3jq6VyrRjURrF1F_2t4dKU",
-   "matched_name": "Yo Shrine",
-   "distance_m": 0,
-   "status": "OPERATIONAL",
-   "uri": "https://maps.google.com/?cid=11922286518796115372&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
-   "regular": [],
-   "current": [],
    "fetched": "2026-12-06"
   },
   "Aonodōmon": {
@@ -20780,6 +20684,342 @@
     }
    ],
    "fetched": "2026-12-07"
+  },
+  "LaLa Port Fukuoka": {
+   "place_id": "ChIJEdlnmueRQTURANHkHiY3d-U",
+   "matched_name": "LaLa Port Fukuoka",
+   "distance_m": 0,
+   "status": "OPERATIONAL",
+   "uri": "https://maps.google.com/?cid=16534745193780662528&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "regular": [
+    {
+     "open": {
+      "day": 0,
+      "hour": 10,
+      "minute": 0
+     },
+     "close": {
+      "day": 0,
+      "hour": 21,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 1,
+      "hour": 10,
+      "minute": 0
+     },
+     "close": {
+      "day": 1,
+      "hour": 21,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 2,
+      "hour": 10,
+      "minute": 0
+     },
+     "close": {
+      "day": 2,
+      "hour": 21,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 3,
+      "hour": 10,
+      "minute": 0
+     },
+     "close": {
+      "day": 3,
+      "hour": 21,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 4,
+      "hour": 10,
+      "minute": 0
+     },
+     "close": {
+      "day": 4,
+      "hour": 21,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 5,
+      "hour": 10,
+      "minute": 0
+     },
+     "close": {
+      "day": 5,
+      "hour": 21,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 6,
+      "hour": 10,
+      "minute": 0
+     },
+     "close": {
+      "day": 6,
+      "hour": 21,
+      "minute": 0
+     }
+    }
+   ],
+   "current": [
+    {
+     "open": {
+      "day": 0,
+      "hour": 10,
+      "minute": 0,
+      "date": {
+       "year": 2026,
+       "month": 12,
+       "day": 13
+      }
+     },
+     "close": {
+      "day": 0,
+      "hour": 21,
+      "minute": 0,
+      "date": {
+       "year": 2026,
+       "month": 12,
+       "day": 13
+      }
+     }
+    },
+    {
+     "open": {
+      "day": 1,
+      "hour": 10,
+      "minute": 0,
+      "date": {
+       "year": 2026,
+       "month": 12,
+       "day": 14
+      }
+     },
+     "close": {
+      "day": 1,
+      "hour": 21,
+      "minute": 0,
+      "date": {
+       "year": 2026,
+       "month": 12,
+       "day": 14
+      }
+     }
+    },
+    {
+     "open": {
+      "day": 2,
+      "hour": 10,
+      "minute": 0,
+      "date": {
+       "year": 2026,
+       "month": 12,
+       "day": 15
+      }
+     },
+     "close": {
+      "day": 2,
+      "hour": 21,
+      "minute": 0,
+      "date": {
+       "year": 2026,
+       "month": 12,
+       "day": 15
+      }
+     }
+    },
+    {
+     "open": {
+      "day": 3,
+      "hour": 10,
+      "minute": 0,
+      "date": {
+       "year": 2026,
+       "month": 12,
+       "day": 16
+      }
+     },
+     "close": {
+      "day": 3,
+      "hour": 21,
+      "minute": 0,
+      "date": {
+       "year": 2026,
+       "month": 12,
+       "day": 16
+      }
+     }
+    },
+    {
+     "open": {
+      "day": 4,
+      "hour": 10,
+      "minute": 0,
+      "date": {
+       "year": 2026,
+       "month": 12,
+       "day": 10
+      }
+     },
+     "close": {
+      "day": 4,
+      "hour": 21,
+      "minute": 0,
+      "date": {
+       "year": 2026,
+       "month": 12,
+       "day": 10
+      }
+     }
+    },
+    {
+     "open": {
+      "day": 5,
+      "hour": 10,
+      "minute": 0,
+      "date": {
+       "year": 2026,
+       "month": 12,
+       "day": 11
+      }
+     },
+     "close": {
+      "day": 5,
+      "hour": 21,
+      "minute": 0,
+      "date": {
+       "year": 2026,
+       "month": 12,
+       "day": 11
+      }
+     }
+    },
+    {
+     "open": {
+      "day": 6,
+      "hour": 10,
+      "minute": 0,
+      "date": {
+       "year": 2026,
+       "month": 12,
+       "day": 12
+      }
+     },
+     "close": {
+      "day": 6,
+      "hour": 21,
+      "minute": 0,
+      "date": {
+       "year": 2026,
+       "month": 12,
+       "day": 12
+      }
+     }
+    }
+   ],
+   "fetched": "2026-12-09"
+  },
+  "Fukuoka City Hall West Side Fureai Plaza (Christmas market)": {
+   "place_id": "ChIJ_wXb05GRQTURVaL5eWeI1U4",
+   "matched_name": "Fukuoka City Hall West Side Fureai Plaza",
+   "distance_m": 0,
+   "status": "OPERATIONAL",
+   "uri": "https://maps.google.com/?cid=5680596483007160917&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "regular": [
+    {
+     "open": {
+      "day": 0,
+      "hour": 0,
+      "minute": 0
+     }
+    }
+   ],
+   "current": [
+    {
+     "open": {
+      "day": 4,
+      "hour": 0,
+      "minute": 0,
+      "truncated": true,
+      "date": {
+       "year": 2026,
+       "month": 12,
+       "day": 10
+      }
+     },
+     "close": {
+      "day": 3,
+      "hour": 23,
+      "minute": 59,
+      "truncated": true,
+      "date": {
+       "year": 2026,
+       "month": 12,
+       "day": 16
+      }
+     }
+    }
+   ],
+   "fetched": "2026-12-09"
+  },
+  "Tenjin Central Park (Christmas market)": {
+   "place_id": "ChIJAUWrm5GRQTURiPRfQmao_JE",
+   "matched_name": "Tenjin Central Park",
+   "distance_m": 0,
+   "status": "OPERATIONAL",
+   "uri": "https://maps.google.com/?cid=10519467986784351368&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "regular": [
+    {
+     "open": {
+      "day": 0,
+      "hour": 0,
+      "minute": 0
+     }
+    }
+   ],
+   "current": [
+    {
+     "open": {
+      "day": 4,
+      "hour": 0,
+      "minute": 0,
+      "truncated": true,
+      "date": {
+       "year": 2026,
+       "month": 12,
+       "day": 10
+      }
+     },
+     "close": {
+      "day": 3,
+      "hour": 23,
+      "minute": 59,
+      "truncated": true,
+      "date": {
+       "year": 2026,
+       "month": 12,
+       "day": 16
+      }
+     }
+    }
+   ],
+   "fetched": "2026-12-09"
   }
  },
  "visits": {
@@ -21338,16 +21578,6 @@
    ]
   },
   "Day 8 - Wed 9 Dec: Usa inland falls, Aonodomon, Yabakei and return the car in Fukuoka": {
-   "Higashi Shiiya Falls": [
-    {
-     "date": "Wed 9 Dec",
-     "iso": "2026-12-09",
-     "text": "Open 24 hours",
-     "closed": false,
-     "unknown": false,
-     "source": "live"
-    }
-   ],
    "Susaki Falls Observation Deck": [
     {
      "date": "Wed 9 Dec",
@@ -21356,26 +21586,6 @@
      "closed": false,
      "unknown": false,
      "source": "live"
-    }
-   ],
-   "Amari Falls": [
-    {
-     "date": "Wed 9 Dec",
-     "iso": "2026-12-09",
-     "text": "Open 24 hours",
-     "closed": false,
-     "unknown": false,
-     "source": "live"
-    }
-   ],
-   "Yo Shrine": [
-    {
-     "date": "Wed 9 Dec",
-     "iso": "2026-12-09",
-     "text": "Opening hours not listed on Google (check the official site)",
-     "closed": false,
-     "unknown": true,
-     "source": "none"
     }
    ],
    "Aonodōmon": [
@@ -21427,6 +21637,26 @@
      "unknown": false,
      "source": "live"
     }
+   ],
+   "Life-Size RX-93ff 𝛎 Gundam Statue": [
+    {
+     "date": "Wed 9 Dec",
+     "iso": "2026-12-09",
+     "text": "Open 24 hours",
+     "closed": false,
+     "unknown": false,
+     "source": "live"
+    }
+   ],
+   "LaLa Port Fukuoka": [
+    {
+     "date": "Wed 9 Dec",
+     "iso": "2026-12-09",
+     "text": "Closed all day (Google's live hours for this week)",
+     "closed": true,
+     "unknown": false,
+     "source": "live"
+    }
    ]
   },
   "Day 9 - Thu 10 Dec: Fukuoka city on foot and by train (no car)": {
@@ -21470,16 +21700,6 @@
      "source": "live"
     }
    ],
-   "Life-Size RX-93ff 𝛎 Gundam Statue": [
-    {
-     "date": "Thu 10 Dec",
-     "iso": "2026-12-10",
-     "text": "Open 24 hours",
-     "closed": false,
-     "unknown": false,
-     "source": "live"
-    }
-   ],
    "Canal City Hakata (winter illumination after dark)": [
     {
      "date": "Thu 10 Dec",
@@ -21495,6 +21715,26 @@
      "date": "Thu 10 Dec",
      "iso": "2026-12-10",
      "text": "18:00-03:00 (next day), until 03:00 (opened the evening before)",
+     "closed": false,
+     "unknown": false,
+     "source": "live"
+    }
+   ],
+   "Fukuoka City Hall West Side Fureai Plaza (Christmas market)": [
+    {
+     "date": "Thu 10 Dec",
+     "iso": "2026-12-10",
+     "text": "Open 24 hours",
+     "closed": false,
+     "unknown": false,
+     "source": "live"
+    }
+   ],
+   "Tenjin Central Park (Christmas market)": [
+    {
+     "date": "Thu 10 Dec",
+     "iso": "2026-12-10",
+     "text": "Open 24 hours",
      "closed": false,
      "unknown": false,
      "source": "live"
