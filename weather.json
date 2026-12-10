@@ -68,6 +68,19 @@
    ]
   },
   {
+   "title": "Day 14 - Tue 15 Dec",
+   "date": "2026-12-15",
+   "place": "Universal Studios Japan Arch Gate (security and entry; park opens about 09:00)",
+   "kind": "forecast",
+   "weather_code": 2,
+   "temperature_2m_max": 11.7,
+   "temperature_2m_min": 7.2,
+   "precipitation_sum": 0.0,
+   "snowfall_sum": 0.0,
+   "wind_gusts_10m_max": 34.6,
+   "watch": []
+  },
+  {
    "title": "Day 15 - Wed 16 Dec",
    "date": "2026-12-16",
    "place": "To-ji Temple",
