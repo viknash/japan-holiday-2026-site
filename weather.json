@@ -8,7 +8,7 @@
    "weather_code": 61,
    "temperature_2m_max": 15.8,
    "temperature_2m_min": 12.4,
-   "precipitation_sum": 3.9,
+   "precipitation_sum": 4.1,
    "snowfall_sum": 0.0,
    "wind_gusts_10m_max": 46.8,
    "watch": []
@@ -19,8 +19,8 @@
    "place": "Hiroshima Station (Shinkansen arrive, coin lockers)",
    "kind": "forecast",
    "weather_code": 2,
-   "temperature_2m_max": 16.1,
-   "temperature_2m_min": 9.0,
+   "temperature_2m_max": 15.8,
+   "temperature_2m_min": 9.4,
    "precipitation_sum": 0.0,
    "snowfall_sum": 0.0,
    "wind_gusts_10m_max": 32.0,
@@ -33,7 +33,7 @@
    "kind": "forecast",
    "weather_code": 3,
    "temperature_2m_max": 14.9,
-   "temperature_2m_min": 8.4,
+   "temperature_2m_min": 8.5,
    "precipitation_sum": 0.0,
    "snowfall_sum": 0.0,
    "wind_gusts_10m_max": 29.9,
@@ -363,7 +363,7 @@
    "temperature_2m_min": -9.1,
    "precipitation_sum": 0.3,
    "snowfall_sum": 0.0,
-   "wind_gusts_10m_max": 45.0,
+   "wind_gusts_10m_max": 52.2,
    "watch": []
   },
   {
@@ -376,7 +376,7 @@
    "temperature_2m_min": -11.3,
    "precipitation_sum": 7.2,
    "snowfall_sum": 4.41,
-   "wind_gusts_10m_max": 33.5,
+   "wind_gusts_10m_max": 43.2,
    "watch": [
     "snow 4 cm"
    ]
