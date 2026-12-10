@@ -332,8 +332,8 @@
    "kind": "forecast",
    "weather_code": 71,
    "temperature_2m_max": -1.0,
-   "temperature_2m_min": -8.7,
-   "precipitation_sum": 1.0,
+   "temperature_2m_min": -5.8,
+   "precipitation_sum": 0.85,
    "snowfall_sum": 0.59,
    "wind_gusts_10m_max": 45.7,
    "watch": [
@@ -345,10 +345,10 @@
    "date": "2026-12-25",
    "place": "Noboribetsu Jigokudani (Hell Valley)",
    "kind": "forecast",
-   "weather_code": 51,
-   "temperature_2m_max": -3.4,
-   "temperature_2m_min": -9.1,
-   "precipitation_sum": 0.3,
+   "weather_code": 3,
+   "temperature_2m_max": -2.6,
+   "temperature_2m_min": -7.7,
+   "precipitation_sum": 0.0,
    "snowfall_sum": 0.0,
    "wind_gusts_10m_max": 52.2,
    "watch": []
@@ -360,12 +360,12 @@
    "kind": "forecast",
    "weather_code": 85,
    "temperature_2m_max": -2.3,
-   "temperature_2m_min": -11.3,
-   "precipitation_sum": 7.2,
-   "snowfall_sum": 4.41,
+   "temperature_2m_min": -9.7,
+   "precipitation_sum": 3.2,
+   "snowfall_sum": 1.82,
    "wind_gusts_10m_max": 43.2,
    "watch": [
-    "snow 4 cm"
+    "snow 2 cm"
    ]
   },
   {
@@ -375,12 +375,12 @@
    "kind": "forecast",
    "weather_code": 85,
    "temperature_2m_max": -0.4,
-   "temperature_2m_min": -4.5,
-   "precipitation_sum": 3.05,
-   "snowfall_sum": 1.93,
+   "temperature_2m_min": -3.4,
+   "precipitation_sum": 1.55,
+   "snowfall_sum": 1.09,
    "wind_gusts_10m_max": 60.1,
    "watch": [
-    "snow 2 cm",
+    "snow 1 cm",
     "gusts 60 km/h"
    ]
   }
