@@ -339,6 +339,19 @@
    "watch": []
   },
   {
+   "title": "Option B - Noboribetsu, Lake Toya and Niseko guided day tour (replaces Otaru)",
+   "date": "2026-12-25",
+   "place": "Noboribetsu Jigokudani (Hell Valley)",
+   "kind": "forecast",
+   "weather_code": 45,
+   "temperature_2m_max": -5.5,
+   "temperature_2m_min": -18.0,
+   "precipitation_sum": 0.0,
+   "snowfall_sum": 0.0,
+   "wind_gusts_10m_max": 35.6,
+   "watch": []
+  },
+  {
    "title": "Option C - Biei and Shirogane Blue Pond (long day trip)",
    "date": "2026-12-25",
    "place": "Biei Station (arrive 10:12)",
