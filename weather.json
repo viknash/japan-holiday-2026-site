@@ -1,19 +1,6 @@
 {
  "days": [
   {
-   "title": "Day 10 - Fri 11 Dec",
-   "date": "2026-12-11",
-   "place": "Hiroshima Station (Shinkansen arrive, coin lockers)",
-   "kind": "forecast",
-   "weather_code": 3,
-   "temperature_2m_max": 15.3,
-   "temperature_2m_min": 9.2,
-   "precipitation_sum": 0.0,
-   "snowfall_sum": 0.0,
-   "wind_gusts_10m_max": 36.7,
-   "watch": []
-  },
-  {
    "title": "Day 11 - Sat 12 Dec",
    "date": "2026-12-12",
    "place": "Osaka Castle",
