@@ -23,7 +23,7 @@
    "temperature_2m_min": 8.4,
    "precipitation_sum": 0.0,
    "snowfall_sum": 0.0,
-   "wind_gusts_10m_max": 22.7,
+   "wind_gusts_10m_max": 21.6,
    "watch": []
   },
   {
@@ -36,7 +36,7 @@
    "temperature_2m_min": 7.6,
    "precipitation_sum": 0.0,
    "snowfall_sum": 0.0,
-   "wind_gusts_10m_max": 28.1,
+   "wind_gusts_10m_max": 30.6,
    "watch": []
   },
   {
@@ -46,10 +46,10 @@
    "kind": "forecast",
    "weather_code": 63,
    "temperature_2m_max": 14.0,
-   "temperature_2m_min": 8.3,
-   "precipitation_sum": 13.15,
+   "temperature_2m_min": 8.1,
+   "precipitation_sum": 13.48,
    "snowfall_sum": 0.0,
-   "wind_gusts_10m_max": 59.8,
+   "wind_gusts_10m_max": 58.3,
    "watch": []
   },
   {
@@ -58,11 +58,11 @@
    "place": "Universal Studios Japan Arch Gate (security and entry; park opens about 09:00)",
    "kind": "forecast",
    "weather_code": 3,
-   "temperature_2m_max": 11.0,
-   "temperature_2m_min": 6.7,
+   "temperature_2m_max": 11.2,
+   "temperature_2m_min": 6.5,
    "precipitation_sum": 0.0,
    "snowfall_sum": 0.0,
-   "wind_gusts_10m_max": 31.7,
+   "wind_gusts_10m_max": 33.8,
    "watch": []
   },
   {
@@ -71,11 +71,11 @@
    "place": "To-ji Temple",
    "kind": "forecast",
    "weather_code": 3,
-   "temperature_2m_max": 12.4,
-   "temperature_2m_min": 3.1,
+   "temperature_2m_max": 12.6,
+   "temperature_2m_min": 3.0,
    "precipitation_sum": 0.0,
    "snowfall_sum": 0.0,
-   "wind_gusts_10m_max": 19.4,
+   "wind_gusts_10m_max": 25.2,
    "watch": []
   },
   {
@@ -83,10 +83,10 @@
    "date": "2026-12-17",
    "place": "Kintetsu-Nara Station (arrive 09:38)",
    "kind": "forecast",
-   "weather_code": 81,
-   "temperature_2m_max": 17.9,
-   "temperature_2m_min": 6.8,
-   "precipitation_sum": 11.7,
+   "weather_code": 80,
+   "temperature_2m_max": 16.3,
+   "temperature_2m_min": 6.3,
+   "precipitation_sum": 10.2,
    "snowfall_sum": 0.0,
    "wind_gusts_10m_max": 43.9,
    "watch": []
@@ -386,15 +386,13 @@
    "date": "2026-12-26",
    "place": "JR Tower Observation Deck T38 (suggested)",
    "kind": "forecast",
-   "weather_code": 85,
-   "temperature_2m_max": 1.2,
+   "weather_code": 45,
+   "temperature_2m_max": 2.1,
    "temperature_2m_min": -19.3,
-   "precipitation_sum": 3.3,
-   "snowfall_sum": 1.47,
+   "precipitation_sum": 0.0,
+   "snowfall_sum": 0.0,
    "wind_gusts_10m_max": 33.1,
-   "watch": [
-    "snow 1 cm"
-   ]
+   "watch": []
   }
  ]
 }
