@@ -10,7 +10,7 @@
    "temperature_2m_min": 7.5,
    "precipitation_sum": 0.0,
    "snowfall_sum": 0.0,
-   "wind_gusts_10m_max": 19.8,
+   "wind_gusts_10m_max": 23.4,
    "watch": []
   },
   {
@@ -23,7 +23,7 @@
    "temperature_2m_min": 8.1,
    "precipitation_sum": 0.0,
    "snowfall_sum": 0.0,
-   "wind_gusts_10m_max": 31.7,
+   "wind_gusts_10m_max": 28.1,
    "watch": []
   },
   {
@@ -36,7 +36,7 @@
    "temperature_2m_min": 9.1,
    "precipitation_sum": 3.6,
    "snowfall_sum": 0.0,
-   "wind_gusts_10m_max": 54.4,
+   "wind_gusts_10m_max": 53.3,
    "watch": []
   },
   {
@@ -45,11 +45,11 @@
    "place": "Universal Studios Japan Arch Gate (security and entry; park opens about 09:00)",
    "kind": "forecast",
    "weather_code": 3,
-   "temperature_2m_max": 10.7,
+   "temperature_2m_max": 11.8,
    "temperature_2m_min": 6.7,
    "precipitation_sum": 0.0,
    "snowfall_sum": 0.0,
-   "wind_gusts_10m_max": 35.6,
+   "wind_gusts_10m_max": 34.6,
    "watch": []
   },
   {
@@ -58,11 +58,11 @@
    "place": "To-ji Temple",
    "kind": "forecast",
    "weather_code": 3,
-   "temperature_2m_max": 12.6,
-   "temperature_2m_min": 2.8,
+   "temperature_2m_max": 12.1,
+   "temperature_2m_min": 3.2,
    "precipitation_sum": 0.0,
    "snowfall_sum": 0.0,
-   "wind_gusts_10m_max": 24.5,
+   "wind_gusts_10m_max": 23.8,
    "watch": []
   },
   {
@@ -71,12 +71,14 @@
    "place": "Kintetsu-Nara Station (arrive 09:38)",
    "kind": "forecast",
    "weather_code": 81,
-   "temperature_2m_max": 13.7,
-   "temperature_2m_min": 4.9,
-   "precipitation_sum": 10.8,
+   "temperature_2m_max": 14.2,
+   "temperature_2m_min": 6.9,
+   "precipitation_sum": 18.5,
    "snowfall_sum": 0.0,
-   "wind_gusts_10m_max": 33.5,
-   "watch": []
+   "wind_gusts_10m_max": 37.4,
+   "watch": [
+    "rain 18 mm"
+   ]
   },
   {
    "title": "Day 17 - Fri 18 Dec",
@@ -88,7 +90,7 @@
    "temperature_2m_min": 6.3,
    "precipitation_sum": 0.0,
    "snowfall_sum": 0.0,
-   "wind_gusts_10m_max": 22.7,
+   "wind_gusts_10m_max": 20.9,
    "watch": []
   },
   {
@@ -379,7 +381,7 @@
    "place": "JR Tower Observation Deck T38 (suggested)",
    "kind": "forecast",
    "weather_code": 85,
-   "temperature_2m_max": -1.2,
+   "temperature_2m_max": -2.3,
    "temperature_2m_min": -7.0,
    "precipitation_sum": 8.55,
    "snowfall_sum": 5.98,
