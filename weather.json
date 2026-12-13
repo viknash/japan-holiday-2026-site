@@ -23,7 +23,7 @@
    "temperature_2m_min": 9.4,
    "precipitation_sum": 12.0,
    "snowfall_sum": 0.0,
-   "wind_gusts_10m_max": 57.2,
+   "wind_gusts_10m_max": 58.3,
    "watch": []
   },
   {
@@ -36,7 +36,7 @@
    "temperature_2m_min": 7.3,
    "precipitation_sum": 0.0,
    "snowfall_sum": 0.0,
-   "wind_gusts_10m_max": 34.2,
+   "wind_gusts_10m_max": 33.1,
    "watch": []
   },
   {
@@ -45,11 +45,11 @@
    "place": "To-ji Temple",
    "kind": "forecast",
    "weather_code": 53,
-   "temperature_2m_max": 11.3,
-   "temperature_2m_min": 2.7,
-   "precipitation_sum": 2.1,
+   "temperature_2m_max": 13.1,
+   "temperature_2m_min": 2.8,
+   "precipitation_sum": 1.0,
    "snowfall_sum": 0.0,
-   "wind_gusts_10m_max": 13.0,
+   "wind_gusts_10m_max": 19.4,
    "watch": []
   },
   {
@@ -58,11 +58,11 @@
    "place": "Kintetsu-Nara Station (arrive 09:38)",
    "kind": "forecast",
    "weather_code": 80,
-   "temperature_2m_max": 13.6,
-   "temperature_2m_min": 6.7,
-   "precipitation_sum": 12.3,
+   "temperature_2m_max": 15.7,
+   "temperature_2m_min": 6.9,
+   "precipitation_sum": 11.1,
    "snowfall_sum": 0.0,
-   "wind_gusts_10m_max": 36.7,
+   "wind_gusts_10m_max": 38.2,
    "watch": []
   },
   {
@@ -71,11 +71,11 @@
    "place": "Shin-Osaka Station: board Nozomi 236 at 07:15, change at Nagoya to Kodama 804",
    "kind": "forecast",
    "weather_code": 3,
-   "temperature_2m_max": 14.1,
+   "temperature_2m_max": 14.2,
    "temperature_2m_min": 6.4,
    "precipitation_sum": 0.0,
    "snowfall_sum": 0.0,
-   "wind_gusts_10m_max": 23.8,
+   "wind_gusts_10m_max": 27.4,
    "watch": []
   },
   {
