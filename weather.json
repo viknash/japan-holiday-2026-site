@@ -1,21 +1,6 @@
 {
  "days": [
   {
-   "title": "Day 13 - Mon 14 Dec",
-   "date": "2026-12-14",
-   "place": "Saga-Arashiyama Station",
-   "kind": "forecast",
-   "weather_code": 63,
-   "temperature_2m_max": 14.6,
-   "temperature_2m_min": 8.2,
-   "precipitation_sum": 17.5,
-   "snowfall_sum": 0.0,
-   "wind_gusts_10m_max": 50.8,
-   "watch": [
-    "rain 18 mm"
-   ]
-  },
-  {
    "title": "Day 14 - Tue 15 Dec",
    "date": "2026-12-15",
    "place": "Universal Studios Japan Arch Gate (security and entry; park opens about 09:00)",
@@ -57,7 +42,7 @@
   {
    "title": "Day 17 - Fri 18 Dec",
    "date": "2026-12-18",
-   "place": "Shin-Osaka Station: board Nozomi 236 at 07:15, change at Nagoya to Kodama 804",
+   "place": "Shin-Osaka Station: board Nozomi 384 at 12:21",
    "kind": "forecast",
    "weather_code": 2,
    "temperature_2m_max": 13.5,
@@ -83,18 +68,15 @@
   {
    "title": "Day 19 - Sun 20 Dec",
    "date": "2026-12-20",
-   "place": "Omiya Station: change to Hayabusa 5 (08:42)",
+   "place": "Shin-Hakodate-Hokuto Station: change to a train to Hakodate (about 15:15; check the board)",
    "kind": "forecast",
-   "weather_code": 75,
-   "temperature_2m_max": 6.9,
-   "temperature_2m_min": 0.4,
-   "precipitation_sum": 34.1,
-   "snowfall_sum": 16.66,
-   "wind_gusts_10m_max": 27.7,
-   "watch": [
-    "snow 17 cm",
-    "rain 34 mm"
-   ]
+   "weather_code": 71,
+   "temperature_2m_max": -3.5,
+   "temperature_2m_min": -10.6,
+   "precipitation_sum": 0.1,
+   "snowfall_sum": 0.07,
+   "wind_gusts_10m_max": 40.0,
+   "watch": []
   },
   {
    "title": "Day 20 - Mon 21 Dec",
