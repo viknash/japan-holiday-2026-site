@@ -547,41 +547,13 @@
   34.68425,
   135.82753
  ],
- "Shin-Osaka Station: board Nozomi 236 at 07:15, change at Nagoya to Kodama 804": [
+ "Shin-Osaka Station: board Nozomi 384 at 12:21": [
   34.73347,
   135.50025
  ],
- "Shin-Fuji Station (arrive 09:36)": [
-  35.14237,
-  138.6632
- ],
- "Toyota Rent a Car Shinfuji Ekimae (pick up the car)": [
-  35.14246,
-  138.66204
- ],
- "Shiraito Falls": [
-  35.312867,
-  138.587441
- ],
- "Otodome Falls": [
-  35.31222,
-  138.58917
- ],
- "Fuji Milk Land (Asagiri Plateau, Mt Fuji views)": [
-  35.34054,
-  138.59418
- ],
- "Fujisan Hongu Sengen Taisha": [
-  35.22749,
-  138.61003
- ],
- "Toyota Rent a Car Shinfuji Ekimae (return the car by 15:00)": [
-  35.14246,
-  138.66204
- ],
- "Shin-Fuji Station: board Kodama 828 at 15:41": [
-  35.1425,
-  138.6633
+ "Tokyo Station (arrive 14:51)": [
+  35.68123,
+  139.76712
  ],
  "the Moto Hotel Ueno III (overnight)": [
   35.715534,
@@ -603,15 +575,11 @@
   35.715534,
   139.783105
  ],
- "Omiya Station: change to Hayabusa 5 (08:42)": [
-  35.9064,
-  139.624
- ],
- "Shin-Hakodate-Hokuto Station: change to Hakodate Liner (12:35)": [
+ "Shin-Hakodate-Hokuto Station: change to a train to Hakodate (about 15:15; check the board)": [
   41.9047,
   140.6489
  ],
- "Hakodate Station (arrive 12:50)": [
+ "Hakodate Station (arrive about 15:45)": [
   41.77378,
   140.72647
  ],
@@ -639,11 +607,11 @@
   41.79467,
   140.75402
  ],
- "Hakodate Station: board Limited Express Hokuto 15 at 15:01 (lunch before)": [
+ "Hakodate Station: board Limited Express Hokuto 11 at 12:14 (lunch before)": [
   41.77378,
   140.72647
  ],
- "Sapporo Station (arrive 18:47; hotel check-in)": [
+ "Sapporo Station (arrive 16:03; hotel check-in)": [
   43.06866,
   141.35076
  ],
