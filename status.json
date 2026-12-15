@@ -1,24 +1,24 @@
 {
  "reminders": {
   "label": "Booking and cancellation reminders",
-  "last_run": "2026-12-14T00:02:01+00:00",
+  "last_run": "2026-12-15T00:01:16+00:00",
   "ok": true,
-  "detail": "4 due in the next 3 days; next: Book by Mon 14 Dec (0 days): Lunch reservation: Nigiri Chojiro Ogura, ",
-  "last_ok": "2026-12-14T00:02:01+00:00"
+  "detail": "3 due in the next 3 days; next: Collect tickets Tue 15 Dec (0 days): Nintendo Museum (BOOKED, entry 15",
+  "last_ok": "2026-12-15T00:01:16+00:00"
  },
  "weather": {
   "label": "Weather outlook",
-  "last_run": "2026-12-14T19:06:28+00:00",
+  "last_run": "2026-12-15T00:06:40+00:00",
   "ok": true,
   "detail": "24 trip day(s) forecast, 0 more with typical weather; watch: Day 16 - Thu 17 Dec (rain 20 mm)",
-  "last_ok": "2026-12-14T19:06:28+00:00"
+  "last_ok": "2026-12-15T00:06:40+00:00"
  },
  "push": {
   "label": "Publishing to GitHub",
-  "last_run": "2026-12-14T19:00:01+00:00",
+  "last_run": "2026-12-15T00:00:01+00:00",
   "ok": true,
   "detail": "public site: up to date; project: up to date",
-  "last_ok": "2026-12-14T19:00:01+00:00"
+  "last_ok": "2026-12-15T00:00:01+00:00"
  },
  "maps": {
   "label": "Route maps",
@@ -36,17 +36,17 @@
  },
  "bookings": {
   "label": "Hotel booking emails",
-  "last_run": "2026-12-14T19:06:30+00:00",
+  "last_run": "2026-12-14T23:59:35+00:00",
   "ok": true,
   "detail": "mailbox checked; 11 booking(s) on file",
-  "last_ok": "2026-12-14T19:06:30+00:00"
+  "last_ok": "2026-12-14T23:59:35+00:00"
  },
  "health": {
   "label": "Health checks",
-  "last_run": "2026-12-13T23:00:14+00:00",
+  "last_run": "2026-12-14T23:01:57+00:00",
   "ok": true,
   "detail": "all 8 checks ok",
-  "last_ok": "2026-12-13T23:00:14+00:00"
+  "last_ok": "2026-12-14T23:01:57+00:00"
  },
  "hours": {
   "label": "Opening hours",
@@ -64,10 +64,10 @@
  },
  "flights": {
   "label": "Airline emails (flight changes)",
-  "last_run": "2026-12-14T19:03:15+00:00",
+  "last_run": "2026-12-14T23:57:25+00:00",
   "ok": true,
   "detail": "0 new email(s) read; 0 flight change alert(s) sent",
-  "last_ok": "2026-12-14T19:03:15+00:00"
+  "last_ok": "2026-12-14T23:57:25+00:00"
  },
  "hazards": {
   "label": "Earthquake alerts (JMA)",

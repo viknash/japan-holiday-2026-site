@@ -6,11 +6,11 @@
    "place": "Universal Studios Japan Arch Gate (security and entry; park opens about 09:00)",
    "kind": "forecast",
    "weather_code": 51,
-   "temperature_2m_max": 12.0,
-   "temperature_2m_min": 8.9,
+   "temperature_2m_max": 11.9,
+   "temperature_2m_min": 9.0,
    "precipitation_sum": 0.2,
    "snowfall_sum": 0.0,
-   "wind_gusts_10m_max": 40.7,
+   "wind_gusts_10m_max": 38.5,
    "watch": []
   },
   {
@@ -19,11 +19,11 @@
    "place": "To-ji Temple",
    "kind": "forecast",
    "weather_code": 51,
-   "temperature_2m_max": 13.0,
-   "temperature_2m_min": 5.5,
+   "temperature_2m_max": 13.3,
+   "temperature_2m_min": 5.6,
    "precipitation_sum": 0.3,
    "snowfall_sum": 0.0,
-   "wind_gusts_10m_max": 26.6,
+   "wind_gusts_10m_max": 26.3,
    "watch": []
   },
   {
@@ -36,7 +36,7 @@
    "temperature_2m_min": 7.0,
    "precipitation_sum": 20.4,
    "snowfall_sum": 0.0,
-   "wind_gusts_10m_max": 43.9,
+   "wind_gusts_10m_max": 43.2,
    "watch": [
     "rain 20 mm"
    ]
@@ -47,11 +47,11 @@
    "place": "Shin-Osaka Station: board Nozomi 384 at 12:21",
    "kind": "forecast",
    "weather_code": 3,
-   "temperature_2m_max": 13.3,
-   "temperature_2m_min": 5.8,
+   "temperature_2m_max": 13.6,
+   "temperature_2m_min": 6.3,
    "precipitation_sum": 0.0,
    "snowfall_sum": 0.0,
-   "wind_gusts_10m_max": 26.3,
+   "wind_gusts_10m_max": 25.2,
    "watch": []
   },
   {
@@ -60,8 +60,8 @@
    "place": "Ueno Zoological Gardens",
    "kind": "forecast",
    "weather_code": 3,
-   "temperature_2m_max": 9.6,
-   "temperature_2m_min": 5.9,
+   "temperature_2m_max": 10.1,
+   "temperature_2m_min": 5.8,
    "precipitation_sum": 0.0,
    "snowfall_sum": 0.0,
    "wind_gusts_10m_max": 15.5,
@@ -73,11 +73,11 @@
    "place": "Shin-Hakodate-Hokuto Station: change to a train to Hakodate (about 15:15; check the board)",
    "kind": "forecast",
    "weather_code": 3,
-   "temperature_2m_max": -3.6,
-   "temperature_2m_min": -9.9,
+   "temperature_2m_max": -3.9,
+   "temperature_2m_min": -9.2,
    "precipitation_sum": 0.0,
    "snowfall_sum": 0.0,
-   "wind_gusts_10m_max": 38.2,
+   "wind_gusts_10m_max": 40.0,
    "watch": []
   },
   {
@@ -87,7 +87,7 @@
    "kind": "forecast",
    "weather_code": 2,
    "temperature_2m_max": -1.9,
-   "temperature_2m_min": -8.3,
+   "temperature_2m_min": -7.5,
    "precipitation_sum": 0.0,
    "snowfall_sum": 0.0,
    "wind_gusts_10m_max": 40.7,
