@@ -5,12 +5,12 @@
    "date": "2026-12-16",
    "place": "To-ji Temple",
    "kind": "forecast",
-   "weather_code": 3,
-   "temperature_2m_max": 12.1,
-   "temperature_2m_min": 6.2,
-   "precipitation_sum": 0.0,
+   "weather_code": 51,
+   "temperature_2m_max": 12.6,
+   "temperature_2m_min": 5.7,
+   "precipitation_sum": 0.4,
    "snowfall_sum": 0.0,
-   "wind_gusts_10m_max": 25.2,
+   "wind_gusts_10m_max": 25.9,
    "watch": []
   },
   {
@@ -18,12 +18,12 @@
    "date": "2026-12-17",
    "place": "Kintetsu-Nara Station (arrive 09:38)",
    "kind": "forecast",
-   "weather_code": 63,
-   "temperature_2m_max": 12.7,
+   "weather_code": 61,
+   "temperature_2m_max": 13.7,
    "temperature_2m_min": 8.1,
-   "precipitation_sum": 9.0,
+   "precipitation_sum": 7.8,
    "snowfall_sum": 0.0,
-   "wind_gusts_10m_max": 45.7,
+   "wind_gusts_10m_max": 47.2,
    "watch": []
   },
   {
@@ -36,7 +36,7 @@
    "temperature_2m_min": 6.2,
    "precipitation_sum": 0.0,
    "snowfall_sum": 0.0,
-   "wind_gusts_10m_max": 30.6,
+   "wind_gusts_10m_max": 27.0,
    "watch": []
   },
   {
@@ -45,11 +45,11 @@
    "place": "Ueno Zoological Gardens",
    "kind": "forecast",
    "weather_code": 3,
-   "temperature_2m_max": 9.3,
-   "temperature_2m_min": 6.0,
+   "temperature_2m_max": 9.6,
+   "temperature_2m_min": 6.1,
    "precipitation_sum": 0.0,
    "snowfall_sum": 0.0,
-   "wind_gusts_10m_max": 18.7,
+   "wind_gusts_10m_max": 18.4,
    "watch": []
   },
   {
@@ -58,11 +58,11 @@
    "place": "Shin-Hakodate-Hokuto Station: change to a train to Hakodate (about 15:15; check the board)",
    "kind": "forecast",
    "weather_code": 71,
-   "temperature_2m_max": -3.4,
-   "temperature_2m_min": -8.3,
+   "temperature_2m_max": -2.6,
+   "temperature_2m_min": -7.8,
    "precipitation_sum": 0.1,
    "snowfall_sum": 0.07,
-   "wind_gusts_10m_max": 43.2,
+   "wind_gusts_10m_max": 47.5,
    "watch": []
   },
   {
@@ -70,12 +70,12 @@
    "date": "2026-12-21",
    "place": "Hakodate Morning Market (suggested)",
    "kind": "forecast",
-   "weather_code": 71,
-   "temperature_2m_max": 0.0,
-   "temperature_2m_min": -5.9,
-   "precipitation_sum": 0.2,
-   "snowfall_sum": 0.14,
-   "wind_gusts_10m_max": 30.2,
+   "weather_code": 3,
+   "temperature_2m_max": 0.8,
+   "temperature_2m_min": -4.3,
+   "precipitation_sum": 0.0,
+   "snowfall_sum": 0.0,
+   "wind_gusts_10m_max": 28.4,
    "watch": []
   },
   {
@@ -83,27 +83,25 @@
    "date": "2026-12-22",
    "place": "Hokkaido Jingu shrine and Maruyama Park (suggested)",
    "kind": "forecast",
-   "weather_code": 85,
-   "temperature_2m_max": -1.8,
-   "temperature_2m_min": -14.2,
-   "precipitation_sum": 0.8,
-   "snowfall_sum": 0.56,
-   "wind_gusts_10m_max": 27.4,
-   "watch": [
-    "snow 1 cm"
-   ]
+   "weather_code": 2,
+   "temperature_2m_max": -1.1,
+   "temperature_2m_min": -12.5,
+   "precipitation_sum": 0.0,
+   "snowfall_sum": 0.0,
+   "wind_gusts_10m_max": 21.6,
+   "watch": []
   },
   {
    "title": "Option B - Noboribetsu, Lake Toya and Niseko guided day tour (replaces Otaru)",
    "date": "2026-12-22",
    "place": "Noboribetsu Jigokudani (Hell Valley)",
    "kind": "forecast",
-   "weather_code": 71,
-   "temperature_2m_max": -1.1,
-   "temperature_2m_min": -10.9,
-   "precipitation_sum": 0.4,
-   "snowfall_sum": 0.28,
-   "wind_gusts_10m_max": 48.6,
+   "weather_code": 45,
+   "temperature_2m_max": -2.8,
+   "temperature_2m_min": -11.3,
+   "precipitation_sum": 0.0,
+   "snowfall_sum": 0.0,
+   "wind_gusts_10m_max": 44.6,
    "watch": []
   },
   {
@@ -111,12 +109,12 @@
    "date": "2026-12-22",
    "place": "Biei Station (arrive 10:12)",
    "kind": "forecast",
-   "weather_code": 85,
-   "temperature_2m_max": -3.7,
-   "temperature_2m_min": -17.3,
+   "weather_code": 71,
+   "temperature_2m_max": -2.6,
+   "temperature_2m_min": -8.0,
    "precipitation_sum": 1.2,
    "snowfall_sum": 0.84,
-   "wind_gusts_10m_max": 32.4,
+   "wind_gusts_10m_max": 18.7,
    "watch": [
     "snow 1 cm"
    ]
@@ -126,12 +124,12 @@
    "date": "2026-12-22",
    "place": "Teine Station (arrive 08:02; bus from the South Exit, stand 3, cash or SAPICA)",
    "kind": "forecast",
-   "weather_code": 71,
-   "temperature_2m_max": -0.9,
-   "temperature_2m_min": -13.6,
-   "precipitation_sum": 0.4,
-   "snowfall_sum": 0.28,
-   "wind_gusts_10m_max": 36.7,
+   "weather_code": 2,
+   "temperature_2m_max": -0.8,
+   "temperature_2m_min": -7.0,
+   "precipitation_sum": 0.0,
+   "snowfall_sum": 0.0,
+   "wind_gusts_10m_max": 29.9,
    "watch": []
   },
   {
@@ -139,12 +137,12 @@
    "date": "2026-12-23",
    "place": "Hokkaido Jingu shrine and Maruyama Park (suggested)",
    "kind": "forecast",
-   "weather_code": 85,
-   "temperature_2m_max": -2.1,
-   "temperature_2m_min": -14.9,
-   "precipitation_sum": 0.2,
-   "snowfall_sum": 0.14,
-   "wind_gusts_10m_max": 16.2,
+   "weather_code": 3,
+   "temperature_2m_max": 0.9,
+   "temperature_2m_min": -13.4,
+   "precipitation_sum": 0.0,
+   "snowfall_sum": 0.0,
+   "wind_gusts_10m_max": 15.5,
    "watch": []
   },
   {
@@ -152,12 +150,12 @@
    "date": "2026-12-23",
    "place": "Noboribetsu Jigokudani (Hell Valley)",
    "kind": "forecast",
-   "weather_code": 71,
-   "temperature_2m_max": -0.0,
-   "temperature_2m_min": -10.6,
-   "precipitation_sum": 0.8,
-   "snowfall_sum": 0.14,
-   "wind_gusts_10m_max": 20.9,
+   "weather_code": 45,
+   "temperature_2m_max": 0.6,
+   "temperature_2m_min": -11.5,
+   "precipitation_sum": 0.0,
+   "snowfall_sum": 0.0,
+   "wind_gusts_10m_max": 31.0,
    "watch": []
   },
   {
@@ -165,12 +163,12 @@
    "date": "2026-12-23",
    "place": "Biei Station (arrive 10:12)",
    "kind": "forecast",
-   "weather_code": 71,
-   "temperature_2m_max": -2.7,
-   "temperature_2m_min": -18.5,
-   "precipitation_sum": 0.2,
-   "snowfall_sum": 0.14,
-   "wind_gusts_10m_max": 11.9,
+   "weather_code": 3,
+   "temperature_2m_max": -0.9,
+   "temperature_2m_min": -8.0,
+   "precipitation_sum": 0.0,
+   "snowfall_sum": 0.0,
+   "wind_gusts_10m_max": 21.6,
    "watch": []
   },
   {
@@ -178,69 +176,65 @@
    "date": "2026-12-23",
    "place": "Teine Station (arrive 08:02; bus from the South Exit, stand 3, cash or SAPICA)",
    "kind": "forecast",
+   "weather_code": 2,
+   "temperature_2m_max": 1.4,
+   "temperature_2m_min": -8.2,
+   "precipitation_sum": 0.0,
+   "snowfall_sum": 0.0,
+   "wind_gusts_10m_max": 24.1,
+   "watch": []
+  },
+  {
+   "title": "Option A - Sapporo city (Hokkaido Jingu, Beer Museum, Odori Park, TV Tower)",
+   "date": "2026-12-24",
+   "place": "Hokkaido Jingu shrine and Maruyama Park (suggested)",
+   "kind": "forecast",
    "weather_code": 85,
-   "temperature_2m_max": -2.9,
-   "temperature_2m_min": -14.8,
+   "temperature_2m_max": 4.2,
+   "temperature_2m_min": -6.5,
+   "precipitation_sum": 0.8,
+   "snowfall_sum": 0.07,
+   "wind_gusts_10m_max": 14.8,
+   "watch": []
+  },
+  {
+   "title": "Option B - Noboribetsu, Lake Toya and Niseko guided day tour (replaces Otaru)",
+   "date": "2026-12-24",
+   "place": "Noboribetsu Jigokudani (Hell Valley)",
+   "kind": "forecast",
+   "weather_code": 51,
+   "temperature_2m_max": 2.9,
+   "temperature_2m_min": -5.9,
+   "precipitation_sum": 0.6,
+   "snowfall_sum": 0.0,
+   "wind_gusts_10m_max": 31.7,
+   "watch": []
+  },
+  {
+   "title": "Option C - Biei and Shirogane Blue Pond (long day trip)",
+   "date": "2026-12-24",
+   "place": "Biei Station (arrive 10:12)",
+   "kind": "forecast",
+   "weather_code": 71,
+   "temperature_2m_max": 2.5,
+   "temperature_2m_min": -6.9,
    "precipitation_sum": 0.6,
    "snowfall_sum": 0.42,
-   "wind_gusts_10m_max": 15.8,
+   "wind_gusts_10m_max": 27.0,
    "watch": []
-  },
-  {
-   "title": "Option A - Sapporo city (Hokkaido Jingu, Beer Museum, Odori Park, TV Tower)",
-   "date": "2026-12-24",
-   "place": "Hokkaido Jingu shrine and Maruyama Park (suggested)",
-   "kind": "forecast",
-   "weather_code": 85,
-   "temperature_2m_max": 2.7,
-   "temperature_2m_min": -10.9,
-   "precipitation_sum": 1.0,
-   "snowfall_sum": 0.42,
-   "wind_gusts_10m_max": 26.6,
-   "watch": []
-  },
-  {
-   "title": "Option B - Noboribetsu, Lake Toya and Niseko guided day tour (replaces Otaru)",
-   "date": "2026-12-24",
-   "place": "Noboribetsu Jigokudani (Hell Valley)",
-   "kind": "forecast",
-   "weather_code": 71,
-   "temperature_2m_max": 2.6,
-   "temperature_2m_min": -9.1,
-   "precipitation_sum": 0.4,
-   "snowfall_sum": 0.28,
-   "wind_gusts_10m_max": 22.7,
-   "watch": []
-  },
-  {
-   "title": "Option C - Biei and Shirogane Blue Pond (long day trip)",
-   "date": "2026-12-24",
-   "place": "Biei Station (arrive 10:12)",
-   "kind": "forecast",
-   "weather_code": 85,
-   "temperature_2m_max": 2.1,
-   "temperature_2m_min": -8.3,
-   "precipitation_sum": 2.2,
-   "snowfall_sum": 1.54,
-   "wind_gusts_10m_max": 22.0,
-   "watch": [
-    "snow 2 cm"
-   ]
   },
   {
    "title": "Option D - Full day skiing at Sapporo Teine (Olympia zone)",
    "date": "2026-12-24",
    "place": "Teine Station (arrive 08:02; bus from the South Exit, stand 3, cash or SAPICA)",
    "kind": "forecast",
-   "weather_code": 85,
-   "temperature_2m_max": 2.9,
-   "temperature_2m_min": -8.2,
-   "precipitation_sum": 1.4,
-   "snowfall_sum": 0.98,
-   "wind_gusts_10m_max": 32.8,
-   "watch": [
-    "snow 1 cm"
-   ]
+   "weather_code": 3,
+   "temperature_2m_max": 3.6,
+   "temperature_2m_min": -5.2,
+   "precipitation_sum": 0.0,
+   "snowfall_sum": 0.0,
+   "wind_gusts_10m_max": 17.3,
+   "watch": []
   },
   {
    "title": "Option A - Sapporo city (Hokkaido Jingu, Beer Museum, Odori Park, TV Tower)",
@@ -248,13 +242,13 @@
    "place": "Hokkaido Jingu shrine and Maruyama Park (suggested)",
    "kind": "forecast",
    "weather_code": 85,
-   "temperature_2m_max": -0.5,
-   "temperature_2m_min": -8.5,
-   "precipitation_sum": 7.4,
-   "snowfall_sum": 5.18,
-   "wind_gusts_10m_max": 21.2,
+   "temperature_2m_max": 1.6,
+   "temperature_2m_min": -4.1,
+   "precipitation_sum": 6.8,
+   "snowfall_sum": 0.91,
+   "wind_gusts_10m_max": 14.8,
    "watch": [
-    "snow 5 cm"
+    "snow 1 cm"
    ]
   },
   {
@@ -263,11 +257,11 @@
    "place": "Noboribetsu Jigokudani (Hell Valley)",
    "kind": "forecast",
    "weather_code": 73,
-   "temperature_2m_max": -0.4,
-   "temperature_2m_min": -12.2,
-   "precipitation_sum": 1.8,
-   "snowfall_sum": 1.26,
-   "wind_gusts_10m_max": 32.4,
+   "temperature_2m_max": 1.7,
+   "temperature_2m_min": -4.5,
+   "precipitation_sum": 8.6,
+   "snowfall_sum": 0.7,
+   "wind_gusts_10m_max": 29.2,
    "watch": [
     "snow 1 cm"
    ]
@@ -277,14 +271,14 @@
    "date": "2026-12-25",
    "place": "Biei Station (arrive 10:12)",
    "kind": "forecast",
-   "weather_code": 71,
-   "temperature_2m_max": -2.6,
-   "temperature_2m_min": -12.8,
-   "precipitation_sum": 1.2,
-   "snowfall_sum": 0.84,
-   "wind_gusts_10m_max": 14.0,
+   "weather_code": 73,
+   "temperature_2m_max": 0.7,
+   "temperature_2m_min": -5.1,
+   "precipitation_sum": 2.6,
+   "snowfall_sum": 1.82,
+   "wind_gusts_10m_max": 18.7,
    "watch": [
-    "snow 1 cm"
+    "snow 2 cm"
    ]
   },
   {
@@ -292,15 +286,13 @@
    "date": "2026-12-25",
    "place": "Teine Station (arrive 08:02; bus from the South Exit, stand 3, cash or SAPICA)",
    "kind": "forecast",
-   "weather_code": 85,
-   "temperature_2m_max": 0.6,
-   "temperature_2m_min": -6.1,
-   "precipitation_sum": 8.6,
-   "snowfall_sum": 6.02,
-   "wind_gusts_10m_max": 31.0,
-   "watch": [
-    "snow 6 cm"
-   ]
+   "weather_code": 73,
+   "temperature_2m_max": 2.9,
+   "temperature_2m_min": -2.8,
+   "precipitation_sum": 5.6,
+   "snowfall_sum": 0.21,
+   "wind_gusts_10m_max": 24.1,
+   "watch": []
   },
   {
    "title": "Day 25 - Sat 26 Dec",
@@ -308,13 +300,13 @@
    "place": "JR Tower Observation Deck T38 (suggested)",
    "kind": "forecast",
    "weather_code": 85,
-   "temperature_2m_max": -3.1,
-   "temperature_2m_min": -9.4,
-   "precipitation_sum": 4.6,
-   "snowfall_sum": 3.22,
-   "wind_gusts_10m_max": 24.1,
+   "temperature_2m_max": 1.5,
+   "temperature_2m_min": -6.3,
+   "precipitation_sum": 10.2,
+   "snowfall_sum": 6.02,
+   "wind_gusts_10m_max": 35.6,
    "watch": [
-    "snow 3 cm"
+    "snow 6 cm"
    ]
   }
  ]
