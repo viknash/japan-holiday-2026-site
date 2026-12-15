@@ -23,7 +23,7 @@
    "temperature_2m_min": 6.6,
    "precipitation_sum": 0.0,
    "snowfall_sum": 0.0,
-   "wind_gusts_10m_max": 23.8,
+   "wind_gusts_10m_max": 25.2,
    "watch": []
   },
   {
@@ -45,11 +45,11 @@
    "place": "Shin-Osaka Station: board Nozomi 384 at 12:21",
    "kind": "forecast",
    "weather_code": 3,
-   "temperature_2m_max": 13.6,
+   "temperature_2m_max": 13.8,
    "temperature_2m_min": 6.0,
    "precipitation_sum": 0.0,
    "snowfall_sum": 0.0,
-   "wind_gusts_10m_max": 34.9,
+   "wind_gusts_10m_max": 30.6,
    "watch": []
   },
   {
@@ -58,11 +58,11 @@
    "place": "Ueno Zoological Gardens",
    "kind": "forecast",
    "weather_code": 3,
-   "temperature_2m_max": 10.6,
-   "temperature_2m_min": 5.1,
+   "temperature_2m_max": 9.3,
+   "temperature_2m_min": 6.0,
    "precipitation_sum": 0.0,
    "snowfall_sum": 0.0,
-   "wind_gusts_10m_max": 20.5,
+   "wind_gusts_10m_max": 18.7,
    "watch": []
   },
   {
@@ -71,11 +71,11 @@
    "place": "Shin-Hakodate-Hokuto Station: change to a train to Hakodate (about 15:15; check the board)",
    "kind": "forecast",
    "weather_code": 71,
-   "temperature_2m_max": -4.1,
-   "temperature_2m_min": -10.5,
+   "temperature_2m_max": -3.4,
+   "temperature_2m_min": -8.3,
    "precipitation_sum": 0.1,
    "snowfall_sum": 0.07,
-   "wind_gusts_10m_max": 45.0,
+   "wind_gusts_10m_max": 43.2,
    "watch": []
   },
   {
@@ -84,11 +84,11 @@
    "place": "Hakodate Morning Market (suggested)",
    "kind": "forecast",
    "weather_code": 71,
-   "temperature_2m_max": 0.1,
-   "temperature_2m_min": -9.8,
+   "temperature_2m_max": 0.0,
+   "temperature_2m_min": -5.9,
    "precipitation_sum": 0.2,
    "snowfall_sum": 0.14,
-   "wind_gusts_10m_max": 29.9,
+   "wind_gusts_10m_max": 30.2,
    "watch": []
   },
   {
