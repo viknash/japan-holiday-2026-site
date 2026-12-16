@@ -5,12 +5,12 @@
    "date": "2026-12-16",
    "place": "To-ji Temple",
    "kind": "forecast",
-   "weather_code": 61,
+   "weather_code": 51,
    "temperature_2m_max": 12.9,
-   "temperature_2m_min": 6.0,
-   "precipitation_sum": 1.3,
+   "temperature_2m_min": 6.4,
+   "precipitation_sum": 0.1,
    "snowfall_sum": 0.0,
-   "wind_gusts_10m_max": 25.9,
+   "wind_gusts_10m_max": 23.0,
    "watch": []
   },
   {
@@ -18,12 +18,12 @@
    "date": "2026-12-17",
    "place": "Kintetsu-Nara Station (arrive 09:38)",
    "kind": "forecast",
-   "weather_code": 61,
-   "temperature_2m_max": 13.7,
-   "temperature_2m_min": 8.1,
-   "precipitation_sum": 8.8,
+   "weather_code": 63,
+   "temperature_2m_max": 13.6,
+   "temperature_2m_min": 7.8,
+   "precipitation_sum": 13.1,
    "snowfall_sum": 0.0,
-   "wind_gusts_10m_max": 47.2,
+   "wind_gusts_10m_max": 51.5,
    "watch": []
   },
   {
@@ -36,7 +36,7 @@
    "temperature_2m_min": 6.2,
    "precipitation_sum": 0.0,
    "snowfall_sum": 0.0,
-   "wind_gusts_10m_max": 27.0,
+   "wind_gusts_10m_max": 28.4,
    "watch": []
   },
   {
@@ -45,11 +45,11 @@
    "place": "Ueno Zoological Gardens",
    "kind": "forecast",
    "weather_code": 3,
-   "temperature_2m_max": 9.6,
-   "temperature_2m_min": 6.1,
+   "temperature_2m_max": 9.4,
+   "temperature_2m_min": 6.0,
    "precipitation_sum": 0.0,
    "snowfall_sum": 0.0,
-   "wind_gusts_10m_max": 18.4,
+   "wind_gusts_10m_max": 16.6,
    "watch": []
   },
   {
@@ -57,12 +57,12 @@
    "date": "2026-12-20",
    "place": "Shin-Hakodate-Hokuto Station: change to a train to Hakodate (about 15:15; check the board)",
    "kind": "forecast",
-   "weather_code": 71,
+   "weather_code": 3,
    "temperature_2m_max": -2.6,
-   "temperature_2m_min": -7.8,
-   "precipitation_sum": 0.1,
-   "snowfall_sum": 0.07,
-   "wind_gusts_10m_max": 47.5,
+   "temperature_2m_min": -7.7,
+   "precipitation_sum": 0.0,
+   "snowfall_sum": 0.0,
+   "wind_gusts_10m_max": 43.6,
    "watch": []
   },
   {
@@ -71,11 +71,11 @@
    "place": "Hakodate Morning Market (suggested)",
    "kind": "forecast",
    "weather_code": 3,
-   "temperature_2m_max": 0.8,
-   "temperature_2m_min": -4.3,
+   "temperature_2m_max": 1.0,
+   "temperature_2m_min": -4.9,
    "precipitation_sum": 0.0,
    "snowfall_sum": 0.0,
-   "wind_gusts_10m_max": 28.4,
+   "wind_gusts_10m_max": 27.7,
    "watch": []
   },
   {
@@ -83,7 +83,7 @@
    "date": "2026-12-22",
    "place": "Hokkaido Jingu shrine and Maruyama Park (suggested)",
    "kind": "forecast",
-   "weather_code": 2,
+   "weather_code": 3,
    "temperature_2m_max": -1.1,
    "temperature_2m_min": -12.5,
    "precipitation_sum": 0.0,
@@ -112,8 +112,8 @@
    "weather_code": 71,
    "temperature_2m_max": -2.6,
    "temperature_2m_min": -8.0,
-   "precipitation_sum": 1.2,
-   "snowfall_sum": 0.84,
+   "precipitation_sum": 1.3,
+   "snowfall_sum": 0.91,
    "wind_gusts_10m_max": 18.7,
    "watch": [
     "snow 1 cm"
