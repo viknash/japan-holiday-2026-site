@@ -1,19 +1,6 @@
 {
  "days": [
   {
-   "title": "Day 16 - Thu 17 Dec",
-   "date": "2026-12-17",
-   "place": "Kintetsu-Nara Station (arrive 09:38)",
-   "kind": "forecast",
-   "weather_code": 63,
-   "temperature_2m_max": 12.4,
-   "temperature_2m_min": 8.1,
-   "precipitation_sum": 9.6,
-   "snowfall_sum": 0.0,
-   "wind_gusts_10m_max": 45.4,
-   "watch": []
-  },
-  {
    "title": "Day 17 - Fri 18 Dec",
    "date": "2026-12-18",
    "place": "Shin-Osaka Station: board Nozomi 384 at 12:21",
