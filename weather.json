@@ -19,8 +19,8 @@
    "place": "Ueno Zoological Gardens",
    "kind": "forecast",
    "weather_code": 2,
-   "temperature_2m_max": 12.4,
-   "temperature_2m_min": 7.4,
+   "temperature_2m_max": 12.2,
+   "temperature_2m_min": 7.3,
    "precipitation_sum": 0.0,
    "snowfall_sum": 0.0,
    "wind_gusts_10m_max": 15.8,
@@ -34,8 +34,8 @@
    "weather_code": 71,
    "temperature_2m_max": -3.4,
    "temperature_2m_min": -7.3,
-   "precipitation_sum": 1.4,
-   "snowfall_sum": 0.98,
+   "precipitation_sum": 1.0,
+   "snowfall_sum": 0.7,
    "wind_gusts_10m_max": 43.6,
    "watch": [
     "snow 1 cm"
