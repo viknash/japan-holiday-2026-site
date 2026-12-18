@@ -6,7 +6,7 @@
    "place": "Shin-Osaka Station: board Nozomi 384 at 12:21",
    "kind": "forecast",
    "weather_code": 2,
-   "temperature_2m_max": 13.6,
+   "temperature_2m_max": 13.5,
    "temperature_2m_min": 6.5,
    "precipitation_sum": 0.0,
    "snowfall_sum": 0.0,
@@ -19,11 +19,11 @@
    "place": "Ueno Zoological Gardens",
    "kind": "forecast",
    "weather_code": 2,
-   "temperature_2m_max": 12.5,
-   "temperature_2m_min": 7.5,
+   "temperature_2m_max": 12.4,
+   "temperature_2m_min": 7.4,
    "precipitation_sum": 0.0,
    "snowfall_sum": 0.0,
-   "wind_gusts_10m_max": 15.5,
+   "wind_gusts_10m_max": 15.8,
    "watch": []
   },
   {
@@ -36,7 +36,7 @@
    "temperature_2m_min": -7.3,
    "precipitation_sum": 1.4,
    "snowfall_sum": 0.98,
-   "wind_gusts_10m_max": 43.9,
+   "wind_gusts_10m_max": 43.6,
    "watch": [
     "snow 1 cm"
    ]
@@ -47,11 +47,11 @@
    "place": "Hakodate Morning Market (suggested)",
    "kind": "forecast",
    "weather_code": 3,
-   "temperature_2m_max": 0.9,
+   "temperature_2m_max": 0.7,
    "temperature_2m_min": -3.0,
    "precipitation_sum": 0.0,
    "snowfall_sum": 0.0,
-   "wind_gusts_10m_max": 26.6,
+   "wind_gusts_10m_max": 29.9,
    "watch": []
   },
   {
@@ -60,11 +60,11 @@
    "place": "Hokkaido Jingu shrine and Maruyama Park (suggested)",
    "kind": "forecast",
    "weather_code": 71,
-   "temperature_2m_max": 1.3,
-   "temperature_2m_min": -9.8,
-   "precipitation_sum": 0.1,
-   "snowfall_sum": 0.07,
-   "wind_gusts_10m_max": 15.8,
+   "temperature_2m_max": 1.9,
+   "temperature_2m_min": -8.7,
+   "precipitation_sum": 0.3,
+   "snowfall_sum": 0.35,
+   "wind_gusts_10m_max": 15.5,
    "watch": []
   },
   {
@@ -72,12 +72,12 @@
    "date": "2026-12-22",
    "place": "Noboribetsu Jigokudani (Hell Valley)",
    "kind": "forecast",
-   "weather_code": 85,
-   "temperature_2m_max": 1.2,
-   "temperature_2m_min": -5.2,
-   "precipitation_sum": 0.5,
-   "snowfall_sum": 0.35,
-   "wind_gusts_10m_max": 38.5,
+   "weather_code": 3,
+   "temperature_2m_max": 2.5,
+   "temperature_2m_min": -6.8,
+   "precipitation_sum": 0.0,
+   "snowfall_sum": 0.0,
+   "wind_gusts_10m_max": 38.2,
    "watch": []
   },
   {
@@ -86,11 +86,11 @@
    "place": "Biei Station (arrive 10:12)",
    "kind": "forecast",
    "weather_code": 3,
-   "temperature_2m_max": -0.5,
-   "temperature_2m_min": -13.1,
+   "temperature_2m_max": 0.1,
+   "temperature_2m_min": -10.0,
    "precipitation_sum": 0.0,
    "snowfall_sum": 0.0,
-   "wind_gusts_10m_max": 21.6,
+   "wind_gusts_10m_max": 24.5,
    "watch": []
   },
   {
@@ -99,11 +99,11 @@
    "place": "Teine Station (arrive 08:02; bus from the South Exit, stand 3, cash or SAPICA)",
    "kind": "forecast",
    "weather_code": 71,
-   "temperature_2m_max": 1.1,
-   "temperature_2m_min": -7.6,
-   "precipitation_sum": 0.2,
-   "snowfall_sum": 0.14,
-   "wind_gusts_10m_max": 13.3,
+   "temperature_2m_max": 2.0,
+   "temperature_2m_min": -5.8,
+   "precipitation_sum": 0.4,
+   "snowfall_sum": 0.28,
+   "wind_gusts_10m_max": 15.8,
    "watch": []
   },
   {
@@ -112,11 +112,11 @@
    "place": "Hokkaido Jingu shrine and Maruyama Park (suggested)",
    "kind": "forecast",
    "weather_code": 45,
-   "temperature_2m_max": 2.4,
-   "temperature_2m_min": -13.0,
+   "temperature_2m_max": 2.8,
+   "temperature_2m_min": -11.6,
    "precipitation_sum": 0.0,
    "snowfall_sum": 0.0,
-   "wind_gusts_10m_max": 22.3,
+   "wind_gusts_10m_max": 25.6,
    "watch": []
   },
   {
@@ -125,11 +125,11 @@
    "place": "Noboribetsu Jigokudani (Hell Valley)",
    "kind": "forecast",
    "weather_code": 71,
-   "temperature_2m_max": 3.5,
-   "temperature_2m_min": -3.7,
-   "precipitation_sum": 0.4,
+   "temperature_2m_max": 3.2,
+   "temperature_2m_min": -6.4,
+   "precipitation_sum": 0.6,
    "snowfall_sum": 0.14,
-   "wind_gusts_10m_max": 31.3,
+   "wind_gusts_10m_max": 26.3,
    "watch": []
   },
   {
@@ -138,11 +138,11 @@
    "place": "Biei Station (arrive 10:12)",
    "kind": "forecast",
    "weather_code": 2,
-   "temperature_2m_max": 1.9,
-   "temperature_2m_min": -13.1,
+   "temperature_2m_max": 1.1,
+   "temperature_2m_min": -11.8,
    "precipitation_sum": 0.0,
    "snowfall_sum": 0.0,
-   "wind_gusts_10m_max": 17.6,
+   "wind_gusts_10m_max": 19.1,
    "watch": []
   },
   {
@@ -150,12 +150,12 @@
    "date": "2026-12-23",
    "place": "Teine Station (arrive 08:02; bus from the South Exit, stand 3, cash or SAPICA)",
    "kind": "forecast",
-   "weather_code": 45,
-   "temperature_2m_max": 1.7,
-   "temperature_2m_min": -9.2,
+   "weather_code": 2,
+   "temperature_2m_max": 2.6,
+   "temperature_2m_min": -7.3,
    "precipitation_sum": 0.0,
    "snowfall_sum": 0.0,
-   "wind_gusts_10m_max": 23.4,
+   "wind_gusts_10m_max": 29.2,
    "watch": []
   },
   {
@@ -164,9 +164,9 @@
    "place": "Hokkaido Jingu shrine and Maruyama Park (suggested)",
    "kind": "forecast",
    "weather_code": 85,
-   "temperature_2m_max": 4.5,
+   "temperature_2m_max": 4.1,
    "temperature_2m_min": -4.6,
-   "precipitation_sum": 2.1,
+   "precipitation_sum": 3.6,
    "snowfall_sum": 0.7,
    "wind_gusts_10m_max": 34.9,
    "watch": [
@@ -178,12 +178,12 @@
    "date": "2026-12-24",
    "place": "Noboribetsu Jigokudani (Hell Valley)",
    "kind": "forecast",
-   "weather_code": 71,
-   "temperature_2m_max": 2.8,
+   "weather_code": 51,
+   "temperature_2m_max": 3.3,
    "temperature_2m_min": -7.0,
-   "precipitation_sum": 2.3,
-   "snowfall_sum": 0.07,
-   "wind_gusts_10m_max": 54.0,
+   "precipitation_sum": 1.2,
+   "snowfall_sum": 0.0,
+   "wind_gusts_10m_max": 54.7,
    "watch": []
   },
   {
@@ -192,13 +192,13 @@
    "place": "Biei Station (arrive 10:12)",
    "kind": "forecast",
    "weather_code": 85,
-   "temperature_2m_max": 3.2,
+   "temperature_2m_max": 2.8,
    "temperature_2m_min": -7.8,
-   "precipitation_sum": 4.2,
-   "snowfall_sum": 2.1,
-   "wind_gusts_10m_max": 31.3,
+   "precipitation_sum": 2.7,
+   "snowfall_sum": 1.47,
+   "wind_gusts_10m_max": 33.5,
    "watch": [
-    "snow 2 cm"
+    "snow 1 cm"
    ]
   },
   {
@@ -207,9 +207,9 @@
    "place": "Teine Station (arrive 08:02; bus from the South Exit, stand 3, cash or SAPICA)",
    "kind": "forecast",
    "weather_code": 73,
-   "temperature_2m_max": 5.0,
+   "temperature_2m_max": 4.5,
    "temperature_2m_min": -4.1,
-   "precipitation_sum": 2.4,
+   "precipitation_sum": 1.8,
    "snowfall_sum": 0.7,
    "wind_gusts_10m_max": 56.9,
    "watch": [
