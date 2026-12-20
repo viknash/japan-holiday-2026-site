@@ -1,24 +1,24 @@
 {
  "reminders": {
   "label": "Booking and cancellation reminders",
-  "last_run": "2026-12-19T00:02:01+00:00",
+  "last_run": "2026-12-20T00:00:29+00:00",
   "ok": true,
-  "detail": "3 due in the next 3 days; next: Book by Sun 20 Dec (1 days): Noboribetsu, Lake Toya and Niseko guided ",
-  "last_ok": "2026-12-19T00:02:01+00:00"
+  "detail": "3 due in the next 3 days; next: Book by Sun 20 Dec (0 days): Noboribetsu, Lake Toya and Niseko guided ",
+  "last_ok": "2026-12-20T00:00:29+00:00"
  },
  "weather": {
   "label": "Weather outlook",
-  "last_run": "2026-12-19T23:06:52+00:00",
+  "last_run": "2026-12-20T00:07:14+00:00",
   "ok": true,
   "detail": "19 trip day(s) forecast, 0 more with typical weather; watch: Day 19 - Sun 20 Dec (snow 1 cm)",
-  "last_ok": "2026-12-19T23:06:52+00:00"
+  "last_ok": "2026-12-20T00:07:14+00:00"
  },
  "push": {
   "label": "Publishing to GitHub",
-  "last_run": "2026-12-19T23:00:01+00:00",
+  "last_run": "2026-12-20T00:00:01+00:00",
   "ok": true,
   "detail": "public site: up to date; project: up to date",
-  "last_ok": "2026-12-19T23:00:01+00:00"
+  "last_ok": "2026-12-20T00:00:01+00:00"
  },
  "maps": {
   "label": "Route maps",
@@ -36,10 +36,10 @@
  },
  "bookings": {
   "label": "Hotel booking emails",
-  "last_run": "2026-12-19T22:57:04+00:00",
+  "last_run": "2026-12-20T00:02:39+00:00",
   "ok": true,
   "detail": "mailbox checked; 11 booking(s) on file",
-  "last_ok": "2026-12-19T22:57:04+00:00"
+  "last_ok": "2026-12-20T00:02:39+00:00"
  },
  "health": {
   "label": "Health checks",
@@ -64,10 +64,10 @@
  },
  "flights": {
   "label": "Airline emails (flight changes)",
-  "last_run": "2026-12-19T23:01:28+00:00",
+  "last_run": "2026-12-20T00:07:02+00:00",
   "ok": true,
   "detail": "0 new email(s) read; 0 flight change alert(s) sent",
-  "last_ok": "2026-12-19T23:01:28+00:00"
+  "last_ok": "2026-12-20T00:07:02+00:00"
  },
  "hazards": {
   "label": "Earthquake alerts (JMA)",
