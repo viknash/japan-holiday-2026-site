@@ -5,13 +5,15 @@
    "date": "2026-12-24",
    "place": "Hokkaido Jingu shrine and Maruyama Park (suggested)",
    "kind": "forecast",
-   "weather_code": 71,
-   "temperature_2m_max": 2.7,
-   "temperature_2m_min": -4.3,
-   "precipitation_sum": 6.1,
-   "snowfall_sum": 0.35,
-   "wind_gusts_10m_max": 53.6,
-   "watch": []
+   "weather_code": 85,
+   "temperature_2m_max": 2.8,
+   "temperature_2m_min": -4.9,
+   "precipitation_sum": 5.6,
+   "snowfall_sum": 0.63,
+   "wind_gusts_10m_max": 48.2,
+   "watch": [
+    "snow 1 cm"
+   ]
   },
   {
    "title": "Option B - Noboribetsu, Lake Toya and Niseko guided day tour (replaces Otaru)",
@@ -23,7 +25,7 @@
    "temperature_2m_min": -6.0,
    "precipitation_sum": 1.3,
    "snowfall_sum": 0.07,
-   "wind_gusts_10m_max": 55.4,
+   "wind_gusts_10m_max": 44.3,
    "watch": []
   },
   {
@@ -32,13 +34,13 @@
    "place": "Biei Station (arrive 10:12)",
    "kind": "forecast",
    "weather_code": 85,
-   "temperature_2m_max": 0.5,
-   "temperature_2m_min": -9.3,
-   "precipitation_sum": 2.9,
-   "snowfall_sum": 1.75,
+   "temperature_2m_max": 0.4,
+   "temperature_2m_min": -10.4,
+   "precipitation_sum": 2.6,
+   "snowfall_sum": 1.4,
    "wind_gusts_10m_max": 23.8,
    "watch": [
-    "snow 2 cm"
+    "snow 1 cm"
    ]
   },
   {
@@ -47,14 +49,14 @@
    "place": "Teine Station (arrive 08:02; bus from the South Exit, stand 3, cash or SAPICA)",
    "kind": "forecast",
    "weather_code": 85,
-   "temperature_2m_max": 3.4,
-   "temperature_2m_min": -3.1,
-   "precipitation_sum": 4.9,
-   "snowfall_sum": 0.63,
-   "wind_gusts_10m_max": 68.0,
+   "temperature_2m_max": 3.6,
+   "temperature_2m_min": -3.3,
+   "precipitation_sum": 5.9,
+   "snowfall_sum": 1.05,
+   "wind_gusts_10m_max": 62.3,
    "watch": [
     "snow 1 cm",
-    "gusts 68 km/h"
+    "gusts 62 km/h"
    ]
   },
   {
@@ -63,13 +65,13 @@
    "place": "Hokkaido Jingu shrine and Maruyama Park (suggested)",
    "kind": "forecast",
    "weather_code": 73,
-   "temperature_2m_max": -1.2,
-   "temperature_2m_min": -10.4,
-   "precipitation_sum": 1.5,
-   "snowfall_sum": 1.05,
-   "wind_gusts_10m_max": 32.4,
+   "temperature_2m_max": -1.4,
+   "temperature_2m_min": -10.0,
+   "precipitation_sum": 3.4,
+   "snowfall_sum": 2.31,
+   "wind_gusts_10m_max": 24.1,
    "watch": [
-    "snow 1 cm"
+    "snow 2 cm"
    ]
   },
   {
@@ -82,7 +84,7 @@
    "temperature_2m_min": -6.7,
    "precipitation_sum": 1.6,
    "snowfall_sum": 1.12,
-   "wind_gusts_10m_max": 41.8,
+   "wind_gusts_10m_max": 38.5,
    "watch": [
     "snow 1 cm"
    ]
@@ -92,12 +94,12 @@
    "date": "2026-12-25",
    "place": "Biei Station (arrive 10:12)",
    "kind": "forecast",
-   "weather_code": 73,
-   "temperature_2m_max": -3.8,
-   "temperature_2m_min": -10.8,
-   "precipitation_sum": 2.2,
-   "snowfall_sum": 1.54,
-   "wind_gusts_10m_max": 14.0,
+   "weather_code": 85,
+   "temperature_2m_max": -4.0,
+   "temperature_2m_min": -11.5,
+   "precipitation_sum": 2.8,
+   "snowfall_sum": 1.96,
+   "wind_gusts_10m_max": 16.6,
    "watch": [
     "snow 2 cm"
    ]
@@ -108,13 +110,13 @@
    "place": "Teine Station (arrive 08:02; bus from the South Exit, stand 3, cash or SAPICA)",
    "kind": "forecast",
    "weather_code": 73,
-   "temperature_2m_max": -1.2,
-   "temperature_2m_min": -8.2,
-   "precipitation_sum": 1.6,
-   "snowfall_sum": 1.12,
-   "wind_gusts_10m_max": 50.0,
+   "temperature_2m_max": -1.1,
+   "temperature_2m_min": -7.6,
+   "precipitation_sum": 3.0,
+   "snowfall_sum": 2.03,
+   "wind_gusts_10m_max": 38.2,
    "watch": [
-    "snow 1 cm"
+    "snow 2 cm"
    ]
   },
   {
@@ -122,16 +124,16 @@
    "date": "2026-12-26",
    "place": "JR Tower Observation Deck T38 (suggested)",
    "kind": "forecast",
-   "weather_code": 86,
-   "temperature_2m_max": -2.0,
-   "temperature_2m_min": -11.5,
-   "precipitation_sum": 20.7,
-   "snowfall_sum": 14.49,
-   "wind_gusts_10m_max": 81.0,
+   "weather_code": 85,
+   "temperature_2m_max": -2.2,
+   "temperature_2m_min": -10.7,
+   "precipitation_sum": 19.0,
+   "snowfall_sum": 13.3,
+   "wind_gusts_10m_max": 77.0,
    "watch": [
-    "snow 14 cm",
-    "gusts 81 km/h",
-    "rain 21 mm"
+    "snow 13 cm",
+    "gusts 77 km/h",
+    "rain 19 mm"
    ]
   }
  ]
