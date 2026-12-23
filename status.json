@@ -8,10 +8,10 @@
  },
  "weather": {
   "label": "Weather outlook",
-  "last_run": "2026-12-23T16:06:15+00:00",
+  "last_run": "2026-12-23T17:08:14+00:00",
   "ok": true,
   "detail": "9 trip day(s) forecast, 0 more with typical weather; watch: Option C - Biei and Shirogane Blue Pond (long day trip) (snow 2 cm)",
-  "last_ok": "2026-12-23T16:06:15+00:00"
+  "last_ok": "2026-12-23T17:08:14+00:00"
  },
  "push": {
   "label": "Publishing to GitHub",
@@ -36,10 +36,10 @@
  },
  "bookings": {
   "label": "Hotel booking emails",
-  "last_run": "2026-12-23T16:56:14+00:00",
+  "last_run": "2026-12-23T17:07:13+00:00",
   "ok": true,
   "detail": "mailbox checked; 11 booking(s) on file",
-  "last_ok": "2026-12-23T16:56:14+00:00"
+  "last_ok": "2026-12-23T17:07:13+00:00"
  },
  "health": {
   "label": "Health checks",
@@ -64,10 +64,10 @@
  },
  "flights": {
   "label": "Airline emails (flight changes)",
-  "last_run": "2026-12-23T16:49:42+00:00",
+  "last_run": "2026-12-23T17:00:37+00:00",
   "ok": true,
   "detail": "0 new email(s) read; 0 flight change alert(s) sent",
-  "last_ok": "2026-12-23T16:49:42+00:00"
+  "last_ok": "2026-12-23T17:00:37+00:00"
  },
  "hazards": {
   "label": "Earthquake alerts (JMA)",
