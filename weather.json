@@ -2,60 +2,6 @@
  "days": [
   {
    "title": "Option A - Sapporo city (Hokkaido Jingu, Beer Museum, Odori Park, TV Tower)",
-   "date": "2026-12-23",
-   "place": "Hokkaido Jingu shrine and Maruyama Park (suggested)",
-   "kind": "forecast",
-   "weather_code": 51,
-   "temperature_2m_max": 4.4,
-   "temperature_2m_min": -7.9,
-   "precipitation_sum": 0.4,
-   "snowfall_sum": 0.0,
-   "wind_gusts_10m_max": 25.6,
-   "watch": []
-  },
-  {
-   "title": "Option B - Noboribetsu, Lake Toya and Niseko guided day tour (replaces Otaru)",
-   "date": "2026-12-23",
-   "place": "Noboribetsu Jigokudani (Hell Valley)",
-   "kind": "forecast",
-   "weather_code": 61,
-   "temperature_2m_max": 3.9,
-   "temperature_2m_min": -1.5,
-   "precipitation_sum": 3.8,
-   "snowfall_sum": 0.0,
-   "wind_gusts_10m_max": 28.8,
-   "watch": []
-  },
-  {
-   "title": "Option C - Biei and Shirogane Blue Pond (long day trip)",
-   "date": "2026-12-23",
-   "place": "Biei Station (arrive 10:12)",
-   "kind": "forecast",
-   "weather_code": 85,
-   "temperature_2m_max": 2.1,
-   "temperature_2m_min": -5.8,
-   "precipitation_sum": 0.8,
-   "snowfall_sum": 0.56,
-   "wind_gusts_10m_max": 32.4,
-   "watch": [
-    "snow 1 cm"
-   ]
-  },
-  {
-   "title": "Option D - Full day skiing at Sapporo Teine (Olympia zone)",
-   "date": "2026-12-23",
-   "place": "Teine Station (arrive 08:02; bus from the South Exit, stand 3, cash or SAPICA)",
-   "kind": "forecast",
-   "weather_code": 51,
-   "temperature_2m_max": 4.1,
-   "temperature_2m_min": -6.5,
-   "precipitation_sum": 0.2,
-   "snowfall_sum": 0.0,
-   "wind_gusts_10m_max": 28.1,
-   "watch": []
-  },
-  {
-   "title": "Option A - Sapporo city (Hokkaido Jingu, Beer Museum, Odori Park, TV Tower)",
    "date": "2026-12-24",
    "place": "Hokkaido Jingu shrine and Maruyama Park (suggested)",
    "kind": "forecast",
