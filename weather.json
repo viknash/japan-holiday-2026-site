@@ -7,10 +7,10 @@
    "kind": "forecast",
    "weather_code": 85,
    "temperature_2m_max": 2.4,
-   "temperature_2m_min": -5.0,
+   "temperature_2m_min": -4.4,
    "precipitation_sum": 6.0,
-   "snowfall_sum": 0.7,
-   "wind_gusts_10m_max": 49.3,
+   "snowfall_sum": 0.63,
+   "wind_gusts_10m_max": 42.5,
    "watch": [
     "snow 1 cm"
    ]
@@ -35,10 +35,10 @@
    "kind": "forecast",
    "weather_code": 85,
    "temperature_2m_max": 0.2,
-   "temperature_2m_min": -10.6,
+   "temperature_2m_min": -8.2,
    "precipitation_sum": 2.4,
    "snowfall_sum": 1.33,
-   "wind_gusts_10m_max": 22.7,
+   "wind_gusts_10m_max": 23.0,
    "watch": [
     "snow 1 cm"
    ]
@@ -50,13 +50,12 @@
    "kind": "forecast",
    "weather_code": 85,
    "temperature_2m_max": 3.5,
-   "temperature_2m_min": -3.3,
+   "temperature_2m_min": -3.1,
    "precipitation_sum": 6.8,
-   "snowfall_sum": 1.33,
-   "wind_gusts_10m_max": 63.0,
+   "snowfall_sum": 1.12,
+   "wind_gusts_10m_max": 58.7,
    "watch": [
-    "snow 1 cm",
-    "gusts 63 km/h"
+    "snow 1 cm"
    ]
   },
   {
@@ -66,9 +65,9 @@
    "kind": "forecast",
    "weather_code": 73,
    "temperature_2m_max": -0.7,
-   "temperature_2m_min": -9.1,
+   "temperature_2m_min": -8.9,
    "precipitation_sum": 3.4,
-   "snowfall_sum": 2.38,
+   "snowfall_sum": 1.89,
    "wind_gusts_10m_max": 22.0,
    "watch": [
     "snow 2 cm"
@@ -84,7 +83,7 @@
    "temperature_2m_min": -6.8,
    "precipitation_sum": 1.7,
    "snowfall_sum": 1.19,
-   "wind_gusts_10m_max": 40.3,
+   "wind_gusts_10m_max": 44.3,
    "watch": [
     "snow 1 cm"
    ]
@@ -96,10 +95,10 @@
    "kind": "forecast",
    "weather_code": 85,
    "temperature_2m_max": -3.6,
-   "temperature_2m_min": -12.0,
+   "temperature_2m_min": -10.7,
    "precipitation_sum": 2.9,
-   "snowfall_sum": 1.96,
-   "wind_gusts_10m_max": 15.5,
+   "snowfall_sum": 2.17,
+   "wind_gusts_10m_max": 16.6,
    "watch": [
     "snow 2 cm"
    ]
@@ -110,11 +109,11 @@
    "place": "Teine Station (arrive 08:02; bus from the South Exit, stand 3, cash or SAPICA)",
    "kind": "forecast",
    "weather_code": 73,
-   "temperature_2m_max": -1.1,
+   "temperature_2m_max": -0.6,
    "temperature_2m_min": -7.0,
    "precipitation_sum": 3.1,
-   "snowfall_sum": 2.24,
-   "wind_gusts_10m_max": 34.2,
+   "snowfall_sum": 1.54,
+   "wind_gusts_10m_max": 37.4,
    "watch": [
     "snow 2 cm"
    ]
@@ -125,14 +124,14 @@
    "place": "JR Tower Observation Deck T38 (suggested)",
    "kind": "forecast",
    "weather_code": 86,
-   "temperature_2m_max": -1.4,
-   "temperature_2m_min": -10.4,
+   "temperature_2m_max": -1.3,
+   "temperature_2m_min": -10.8,
    "precipitation_sum": 24.9,
-   "snowfall_sum": 17.57,
-   "wind_gusts_10m_max": 74.9,
+   "snowfall_sum": 17.01,
+   "wind_gusts_10m_max": 80.3,
    "watch": [
-    "snow 18 cm",
-    "gusts 75 km/h",
+    "snow 17 cm",
+    "gusts 80 km/h",
     "rain 25 mm"
    ]
   }
