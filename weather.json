@@ -21,13 +21,13 @@
    "place": "Noboribetsu Jigokudani (Hell Valley)",
    "kind": "forecast",
    "weather_code": 73,
-   "temperature_2m_max": -2.7,
+   "temperature_2m_max": -2.3,
    "temperature_2m_min": -6.4,
-   "precipitation_sum": 2.9,
-   "snowfall_sum": 2.03,
+   "precipitation_sum": 2.1,
+   "snowfall_sum": 1.47,
    "wind_gusts_10m_max": 42.8,
    "watch": [
-    "snow 2 cm"
+    "snow 1 cm"
    ]
   },
   {
