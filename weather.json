@@ -7,14 +7,14 @@
    "kind": "forecast",
    "weather_code": 86,
    "temperature_2m_max": -1.8,
-   "temperature_2m_min": -13.1,
-   "precipitation_sum": 19.6,
-   "snowfall_sum": 13.79,
-   "wind_gusts_10m_max": 77.0,
+   "temperature_2m_min": -13.3,
+   "precipitation_sum": 18.7,
+   "snowfall_sum": 13.09,
+   "wind_gusts_10m_max": 74.5,
    "watch": [
-    "snow 14 cm",
-    "gusts 77 km/h",
-    "rain 20 mm"
+    "snow 13 cm",
+    "gusts 74 km/h",
+    "rain 19 mm"
    ]
   }
  ]
